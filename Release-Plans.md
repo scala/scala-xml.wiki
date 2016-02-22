@@ -1,23 +1,25 @@
 ## Overview
 
-The following page contains a draft proposal for future releases.  It may not be current or up-to-date.  There are methods in GitHub for the project admin to tag pull requests or issues and assign them to release milestones. However, the notes below include activity outside of pull requests.  It also can allow others to participate in release planning.
+The following page contains a draft proposal for future releases.  It may not be current or up-to-date.
+
+Methods exist in GitHub for the project admin to plan releases by tagging pull requests or issues and assigning them to release milestones. However, the notes below include activity outside of pull requests.  A wiki page also allows others to participate in release planning.
 
 ### Status
 
-The current proposal documents what has already been merged since the last release, [1.0.5](/scala/scala-xml/issues?q=milestone:1.0.5), done on 24-July-2015, and then suggests what to do with the open pull requests.
+The current proposal documents what has already been merged since the last release, [1.0.5](/scala/scala-xml/issues?q=milestone:1.0.5), done on 24-July-2015, and then suggests what to do with the open pull requests and issues.
 
-As of 15-Feb-2016, there are
+As of 22-Feb-2016, there are
 
-- 13 open pull requests, 
-- 21 open issues, and
+- 12 open pull requests, 
+- 22 open issues, and
 - master already contains
   - 1 bug-fix pull request,
   - 2 refactoring pull requests, and then
-  - 7 administrative (build, doc, ...) pull requests.
+  - 8 administrative (build, doc, ...) pull requests.
 
 ### Discussion:
 
-- [@ashawley](/ashawley): The motivation should be to reduce the risk and the scope of any possible regression by spreading changes across multiple releases, rather than including as much as possible in any single release.  Fewer bugs is good for users, and smaller releases are more sustainable for the maintainer.  I proposed, for this next release, adding to the existing merges 3 low-risk pull requests, and 2 no-risk administrative pull requests.  The 3 functionality changes fix bugs, and shouldn't introduce compatibility changes.  The other pull requests only modify the test suite.  I suggest the remaining pull requests are pushed off to [1.0.7](/scala/scala-xml/issues?q=milestone:1.0.7) since they require further discussion and investigation.  I wrote this proposal, and I have favored my own pull requests over others, so don't take my word on those.
+- [@ashawley](/ashawley): The motivation should be to reduce the risk and the scope of any possible regression by spreading changes across multiple releases, rather than including as much as possible in any single release.  Fewer bugs is good for users, and smaller releases are more sustainable for the maintainer.  For the next release, I proposed adding to the existing changes 3 low-risk pull requests, and ~~2~~ 1 no-risk administrative pull requests.  The 3 functionality changes fix bugs, and shouldn't introduce compatibility changes.  The other pull requests only modify the test suite.  I suggest the remaining pull requests are pushed off to [1.0.7](/scala/scala-xml/issues?q=milestone:1.0.7) since they require further discussion and investigation.  I wrote this proposal and favor my own pull requests over others, so don't take my word on those.
   
 ## [1.0.6](/scala/scala-xml/issues?q=milestone:1.0.6)
 - Administrative:
@@ -32,9 +34,9 @@ As of 15-Feb-2016, there are
   - Merged [#84](/scala/scala-xml/pull/84) Remove final keyword from scala.xml.MetaData per FIXME
   - Merged [#59](/scala/scala-xml/pull/59) Exponential complexity in BasicTransformer fixing [#58](/scala/scala-xml/issue/58)
   - Merged [#87](/scala/scala-xml/pull/87) Enable SBT builds for Java 1.7 and 1.9
+  - Merged [#88](/scala/scala-xml/pull/88) Unit test for verifying complexity in [#59](/scala/scala-xml/pull/59)
 - To merge?
   - Merge [#82](/scala/scala-xml/pull/82) Mute console output of test
-  - Merge [#88](/scala/scala-xml/pull/88) Unit test for verifying complexity in [#59](/scala/scala-xml/pull/59)
   - Merge [#91](/scala/scala-xml/pull/91) Empty xmlns attribute fixes [#45](/scala/scala-xml/issue/45)
   - Merge [#92](/scala/scala-xml/pull/92) Fix [#35](/scala/scala-xml/issue/35) OOM on malformed input 
   - Merge [#93](/scala/scala-xml/pull/93) Fix [#44](/scala/scala-xml/pull/44) Accept fifth-edition names [SI-9060](http://issues.scala-lang.org/browse/SI-9060)
