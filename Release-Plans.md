@@ -23,11 +23,13 @@ As of 21-Apr-2016, there are
   
 ## [1.0.6](/scala/scala-xml/issues?q=milestone:1.0.6)
 - Administrative:
+ - Bump version in build.sbt (Already done in [c09fc07](/scala/scala-xml/commit/c09fc07))
  - Remove stale branch, [wip/jsuereth-use-module-plugin](/scala/scala-xml/wip/jsuereth-use-module-plugin)
  - Update crossScalaVersions to 2.11.8 from 2.11.7
  - Update crossScalaVersions to 2.12.0-M3 from 2.12.0-M1 and 2.12.0-M2
  - Change mimaPreviousVersion in build.sbt to more recent scala-xml than [1.0.1](/scala/scala-xml/issues?q=milestone:1.0.1)
  - Ask Scala compiler to update [versions.properties](scala/scala/blob/2.12.x/versions.properties) to next release of scala-xml
+ - Post release, bump version for the next release.
 - Already merged:
  - Merged [#67](/scala/scala-xml/pull/67) Travis container changes
  - Merged [#69](/scala/scala-xml/pull/69), [#70](/scala/scala-xml/pull/70), [#80](/scala/scala-xml/pull/80) README updates
