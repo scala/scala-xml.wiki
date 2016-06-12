@@ -8,19 +8,19 @@ Methods exist in GitHub for the project admin to plan releases by tagging pull r
 
 The current proposal documents what has already been merged since the last release on 24-July-2015, [1.0.5](/scala/scala-xml/issues?q=milestone:1.0.5), and then suggests what to do with the open pull requests and issues.
 
-As of 24-May-2016, there are
+As of 12-Jun-2016, there are
 
-- 13 open pull requests, 
-- 20 open issues, and
+- 14 open pull requests, 
+- 22 open issues, and
 - master already contains
-  - 3 bug-fix pull request,
+  - 4 bug-fix pull request,
   - 2 refactoring pull requests, and then
   - 8 administrative (build, doc, ...) pull requests.
 
 ### Discussion:
 
 - [@biswanaths](/biswanaths): The 1.0.6 release is proposed as issue [#97](/scala/scala-xml/issues/97) on 22-Apr-2016.
-- [@ashawley](/ashawley): The motivation should be to reduce the risk and the scope of any possible regression by spreading changes across multiple releases, rather than including as much as possible in any single release.  Fewer bugs is good for users, and smaller releases are more sustainable for the maintainer.  For the next release, I proposed adding to the existing changes 1 low-risk pull request, and 2 no-risk administrative pull requests.  The 1 functionality changes only fixes defects, and shouldn't introduce compatibility changes.  The other pull requests only modify the build.  I suggest the remaining pull requests are pushed off to [1.0.7](/scala/scala-xml/issues?q=milestone:1.0.7) since they require further discussion and investigation.
+- [@ashawley](/ashawley): The motivation should be to reduce the risk and the scope of any possible regression by spreading changes across multiple releases, rather than including as much as possible in any single release.  Fewer bugs is good for users, and smaller releases are more sustainable for the maintainer.  For the next release, I proposed adding to the existing changes 2 no-risk administrative pull requests.  The functionality changes only fix defects, and shouldn't introduce compatibility changes.  The other pull requests only modify the build.  I suggest the remaining pull requests are pushed off to [1.0.7](/scala/scala-xml/issues?q=milestone:1.0.7) since they require further discussion and investigation.
   
 ## [1.0.6](/scala/scala-xml/issues?q=milestone:1.0.6) (as discussed in issue [#97](/scala/scala-xml/issues/97))
 - Administrative:
@@ -30,8 +30,6 @@ As of 24-May-2016, there are
  - [#98](/scala/scala-xml/pull/98) Change `mimaPreviousVersion` in build.sbt to more recent scala-xml than [1.0.1](/scala/scala-xml/issues?q=milestone:1.0.1)
  - Ask Scala compiler to update [versions.properties](scala/scala/blob/2.12.x/versions.properties) to next release of scala-xml
  - Post release, bump version for the next release.
-- Merge?
- - Merge [#99](/scala/scala-xml/pull/99) OOM on malformed input
 - Close?
  - Close [#47](/scala/scala-xml/pull/47) Use [#91](/scala/scala-xml/pull/91) instead for fixing [#45](/scala/scala-xml/pull/45)
 - Already merged:
@@ -45,6 +43,7 @@ As of 24-May-2016, there are
  - Merged [#88](/scala/scala-xml/pull/88) Unit test for verifying complexity in [#59](/scala/scala-xml/pull/59)
  - Merged [#91](/scala/scala-xml/pull/91) Empty `xmlns` attribute fixes [#45](/scala/scala-xml/issue/45)
  - Merged [#92](/scala/scala-xml/pull/92) Fix [#35](/scala/scala-xml/issue/35) OOM on malformed input 
+ - Merged [#99](/scala/scala-xml/pull/99) OOM on malformed input
 
 ## [1.0.7](/scala/scala-xml/issues?q=milestone:1.0.7)
 - Administrative:
