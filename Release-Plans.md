@@ -25,7 +25,6 @@ As of 12-Jun-2016, there are
 ## [1.0.6](/scala/scala-xml/issues?q=milestone:1.0.6) (as discussed in issue [#97](/scala/scala-xml/issues/97))
 - Administrative:
  - Bump version in build.sbt (Already done in [c09fc07](/scala/scala-xml/commit/c09fc07))
- - Remove stale branch, [wip/jsuereth-use-module-plugin](/scala/scala-xml/wip/jsuereth-use-module-plugin)
  - [#100](/scala/scala-xml/pull/100) Update `crossScalaVersions` to 2.11.8 and 2.12.0-M3
  - [#98](/scala/scala-xml/pull/98) Change `mimaPreviousVersion` in build.sbt to more recent scala-xml than [1.0.1](/scala/scala-xml/issues?q=milestone:1.0.1)
  - Ask Scala compiler to update [versions.properties](scala/scala/blob/2.12.x/versions.properties) to next release of scala-xml
@@ -51,7 +50,6 @@ As of 12-Jun-2016, there are
   - Change mimaPreviousVersion in build.sbt to more recent scala-xml
 - Merge?
  - Merge [#43](/scala/scala-xml/pull/43) Extract attributes from multiple elements [SI-9047](http://issues.scala-lang.org/browse/SI-9047)
- - Merge [#82](/scala/scala-xml/pull/82) Mute console output of test
  - Merge [#83](/scala/scala-xml/pull/83) Fix compiler warning introduced by [#59](/scala/scala-xml/pull/59)
  - Merge [#89](/scala/scala-xml/pull/89) `XMLEventReader` does not handle \&apos; properly fix [#72](/scala/scala-xml/pull/72)
  - Merge [#90](/scala/scala-xml/pull/90) Add config for minimizing tags in PrettyPrinter fix [#46](/scala/scala-xml/issue/46) 
