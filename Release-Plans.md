@@ -8,14 +8,14 @@ Methods exist in GitHub for the project admin to plan releases by tagging pull r
 
 The current proposal documents what has already been merged since the last release on 24-July-2015, [1.0.5](/scala/scala-xml/issues?q=milestone:1.0.5), and then suggests what to do with the open pull requests and issues.
 
-As of 12-Jun-2016, there are
+As of 14-Sep-2016, there are
 
-- 14 open pull requests, 
-- 22 open issues, and
+- 12 open pull requests, 
+- 24 open issues, and
 - master already contains
   - 4 bug-fix pull request,
   - 2 refactoring pull requests, and then
-  - 8 administrative (build, doc, ...) pull requests.
+  - 10 administrative (build, doc, ...) pull requests.
 
 ### Discussion:
 
@@ -25,8 +25,6 @@ As of 12-Jun-2016, there are
 ## [1.0.6](/scala/scala-xml/issues?q=milestone:1.0.6) (as discussed in issue [#97](/scala/scala-xml/issues/97))
 - Administrative:
  - Bump version in build.sbt (Already done in [c09fc07](/scala/scala-xml/commit/c09fc07))
- - [#100](/scala/scala-xml/pull/100) Update `crossScalaVersions` to 2.11.8 and 2.12.0-M3
- - [#98](/scala/scala-xml/pull/98) Change `mimaPreviousVersion` in build.sbt to more recent scala-xml than [1.0.1](/scala/scala-xml/issues?q=milestone:1.0.1)
  - Ask Scala compiler to update [versions.properties](scala/scala/blob/2.12.x/versions.properties) to next release of scala-xml
  - Post release, bump version for the next release.
 - Close?
@@ -43,6 +41,8 @@ As of 12-Jun-2016, there are
  - Merged [#91](/scala/scala-xml/pull/91) Empty `xmlns` attribute fixes [#45](/scala/scala-xml/issue/45)
  - Merged [#92](/scala/scala-xml/pull/92) Fix [#35](/scala/scala-xml/issue/35) OOM on malformed input 
  - Merged [#99](/scala/scala-xml/pull/99) OOM on malformed input
+ - Merged [#100](/scala/scala-xml/pull/100) Update `crossScalaVersions` to 2.11.8 and 2.12.0-M3
+ - Merged [#98](/scala/scala-xml/pull/98) Change `mimaPreviousVersion` in build.sbt to more recent scala-xml than [1.0.1](/scala/scala-xml/issues?q=milestone:1.0.1)
 
 ## [1.0.7](/scala/scala-xml/issues?q=milestone:1.0.7)
 - Administrative:
