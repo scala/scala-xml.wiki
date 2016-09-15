@@ -25,8 +25,8 @@ As of 14-Sep-2016, there are
 ## [1.0.6](/scala/scala-xml/issues?q=milestone:1.0.6) (as discussed in issue [#97](/scala/scala-xml/issues/97))
 - Administrative:
  - Bump version in build.sbt (Already done in [c09fc07](/scala/scala-xml/commit/c09fc07))
- - Ask Scala compiler to update [versions.properties](scala/scala/blob/2.12.x/versions.properties) to next release of scala-xml
- - Post release, bump version for the next release.
+ - After the release, ask Scala compiler to update [versions.properties](/scala/scala/blob/2.12.x/versions.properties) to next release of scala-xml
+ - After the release, bump version for the next release.
 - Close?
  - Close [#47](/scala/scala-xml/pull/47) Use [#91](/scala/scala-xml/pull/91) instead for fixing [#45](/scala/scala-xml/pull/45)
 - Already merged:
