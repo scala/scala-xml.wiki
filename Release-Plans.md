@@ -6,46 +6,32 @@ Methods exist in GitHub for the project admin to plan releases by tagging pull r
 
 ### Status
 
-The current proposal documents what has already been merged since the last release on 24-July-2015, [1.0.5](/scala/scala-xml/issues?q=milestone:1.0.5), and then suggests what to do with the open pull requests and issues.
+The current proposal documents what has already been merged since the last release on 14-Sep-2016, [1.0.6](/scala/scala-xml/releases/tag/v1.0.6), and then suggests what to do with the open pull requests and issues.
 
-As of 14-Sep-2016, there are
+As of 16-Sep-2016, there are
 
 - 12 open pull requests, 
-- 24 open issues, and
-- master already contains
-  - 4 bug-fix pull request,
-  - 2 refactoring pull requests, and then
-  - 10 administrative (build, doc, ...) pull requests.
+- 23 open issues, and
+- master currently contains
+  - 0 bug-fix pull request,
+  - 0 refactoring pull requests, and then
+  - 1 administrative (build, doc, ...) pull request.
 
 ### Discussion:
 
-- [@biswanaths](/biswanaths): The 1.0.6 release is proposed as issue [#97](/scala/scala-xml/issues/97) on 22-Apr-2016.
-- [@ashawley](/ashawley): The motivation should be to reduce the risk and the scope of any possible regression by spreading changes across multiple releases, rather than including as much as possible in any single release.  Fewer bugs is good for users, and smaller releases are more sustainable for the maintainer.  For the next release, I proposed adding to the existing changes 2 no-risk administrative pull requests.  The functionality changes only fix defects, and shouldn't introduce compatibility changes.  The other pull requests only modify the build.  I suggest the remaining pull requests are pushed off to [1.0.7](/scala/scala-xml/issues?q=milestone:1.0.7) since they require further discussion and investigation.
+- [@ashawley](/ashawley): The motivation should be to reduce the risk and the scope of any possible regression by spreading changes across multiple releases, rather than including as much as possible in any single release.  Fewer bugs is good for users, and smaller releases are more sustainable for the maintainer.  For the next release, I propose adding to the existing changes 1 no-risk administrative pull requests, 2 bug-fix pull requests and 2 enhancements.  The functionality changes should only fix defects or make improvements that shouldn't introduce compatibility changes.  The other pull requests only modify the build.  I suggest the remaining open pull requests are pushed off to [1.0.8](/scala/scala-xml/issues?q=milestone:1.0.8) since they require further discussion and investigation.
   
-## [1.0.6](/scala/scala-xml/issues?q=milestone:1.0.6) (as discussed in issue [#97](/scala/scala-xml/issues/97))
-- Administrative:
- - Bump version in build.sbt (Already done in [c09fc07](/scala/scala-xml/commit/c09fc07))
- - After the release, ask Scala compiler to update [versions.properties](/scala/scala/blob/2.12.x/versions.properties) to next release of scala-xml
- - After the release, bump version for the next release.
-- Close?
- - Close [#47](/scala/scala-xml/pull/47) Use [#91](/scala/scala-xml/pull/91) instead for fixing [#45](/scala/scala-xml/pull/45)
-- Already merged:
- - Merged [#67](/scala/scala-xml/pull/67) Travis container changes
- - Merged [#69](/scala/scala-xml/pull/69), [#70](/scala/scala-xml/pull/70), [#80](/scala/scala-xml/pull/80) README updates
- - Merged [#78](/scala/scala-xml/pull/78) Add more unit tests for [#43](/scala/scala-xml/pull/43)
- - Merged [#81](/scala/scala-xml/pull/81) Use NodeSeq.fromSeq
- - Merged [#84](/scala/scala-xml/pull/84) Remove final keyword from `scala.xml.MetaData` per FIXME
- - Merged [#59](/scala/scala-xml/pull/59) Exponential complexity in `BasicTransformer` fixing [#58](/scala/scala-xml/issue/58)
- - Merged [#87](/scala/scala-xml/pull/87) Enable SBT builds for Java 1.7 and 1.9
- - Merged [#88](/scala/scala-xml/pull/88) Unit test for verifying complexity in [#59](/scala/scala-xml/pull/59)
- - Merged [#91](/scala/scala-xml/pull/91) Empty `xmlns` attribute fixes [#45](/scala/scala-xml/issue/45)
- - Merged [#92](/scala/scala-xml/pull/92) Fix [#35](/scala/scala-xml/issue/35) OOM on malformed input 
- - Merged [#99](/scala/scala-xml/pull/99) OOM on malformed input
- - Merged [#100](/scala/scala-xml/pull/100) Update `crossScalaVersions` to 2.11.8 and 2.12.0-M3
- - Merged [#98](/scala/scala-xml/pull/98) Change `mimaPreviousVersion` in build.sbt to more recent scala-xml than [1.0.1](/scala/scala-xml/issues?q=milestone:1.0.1)
+## [1.0.6](/scala/scala-xml/releases/tag/v1.0.6)
+ - Released on 14-Sep-2016
+ - Administrative:
+   - Requestd Scala compiler update [versions.properties](/scala/scala/blob/2.12.x/versions.properties) to next release of scala-xml in [scala-dev/#227](/scala/scala-dev/issues/227) 
+   - Close [#47](/scala/scala-xml/pull/47) Fixed for 1.0.6 in [#91](/scala/scala-xml/pull/91) instead for fixing [#45](/scala/scala-xml/pull/45)
 
 ## [1.0.7](/scala/scala-xml/issues?q=milestone:1.0.7)
 - Administrative:
+ - Bump version in build.sbt (last done in [c09fc07](/scala/scala-xml/commit/c09fc07))
+ - After the release, ask Scala compiler to update [versions.properties](/scala/scala/blob/2.12.x/versions.properties) to next release of scala-xml
+ - After the release, bump version for the next release.
   - Update crossScalaVersions to latest
   - Change mimaPreviousVersion in build.sbt to more recent scala-xml
 - Merge?
@@ -60,11 +46,21 @@ As of 14-Sep-2016, there are
 
 ## Past releases
 
-- [1.0.0](www.github.com/scala/scala-xml/issues?q=milestone%3A1.0.0)
-- [1.0.1](www.github.com/scala/scala-xml/issues?q=milestone%3A1.0.1)
-- [1.0.2](www.github.com/scala/scala-xml/issues?q=milestone%3A1.0.2)
-- [1.0.3](www.github.com/scala/scala-xml/issues?q=milestone%3A1.0.3)
-- [1.0.4](www.github.com/scala/scala-xml/issues?q=milestone%3A1.0.4)
-- [1.0.5](www.github.com/scala/scala-xml/issues?q=milestone%3A1.0.5)
+- [1.0.0 release notes](/scala/scala-xml/releases/tag/v1.0.0)
+ - [1.0.0 milestone](/scala/scala-xml/issues?q=milestone%3A1.0.0)
+- [1.0.1 release notes](/scala/scala-xml/releases/tag/v1.0.1)
+ - [1.0.1 milestone](/scala/scala-xml/issues?q=milestone%3A1.0.1)
+- [1.0.2 release notes](/scala/scala-xml/releases/tag/v1.0.2)
+ - [1.0.2 milestone](/scala/scala-xml/issues?q=milestone%3A1.0.2)
+- [1.0.3 release notes](/scala/scala-xml/releases/tag/v1.0.3)
+ - [1.0.3 milestone](/scala/scala-xml/issues?q=milestone%3A1.0.3)
+- [1.0.4 release notes](/scala/scala-xml/releases/tag/v1.0.4)
+ - [1.0.4 milestone](/scala/scala-xml/issues?q=milestone%3A1.0.4)
+- [1.0.5 release notes](/scala/scala-xml/releases/tag/v1.0.5)
+ - [1.0.5 milestone](/scala/scala-xml/issues?q=milestone%3A1.0.5)
+- [1.0.6 release notes](/scala/scala-xml/releases/tag/v1.0.6)
+ - [1.0.6 milestone](/scala/scala-xml/issues?q=milestone%3A1.0.6)
 
 www.github.com/scala/scala-xml/milestones
+
+www.github.com/scala/scala-xml/releases
