@@ -8,23 +8,23 @@ Methods exist in GitHub for the project admin to plan releases by tagging pull r
 
 The current proposal documents what has already been merged since the last release on 14-Sep-2016, [1.0.6](/scala/scala-xml/releases/tag/v1.0.6), and then suggests what to do with the open pull requests and issues.
 
-As of 16-Sep-2016, there are
+As of 20-Sep-2016, there are
 
 - 12 open pull requests, 
 - 23 open issues, and
 - master currently contains
-  - 0 bug-fix pull request,
+  - 0 bug-fix pull requests,
   - 0 refactoring pull requests, and then
-  - 1 administrative (build, doc, ...) pull request.
+  - 0 administrative (build, doc, ...) pull requests.
 
 ### Discussion:
 
 - [@ashawley](/ashawley): The motivation should be to reduce the risk and the scope of any possible regression by spreading changes across multiple releases, rather than including as much as possible in any single release.  Fewer bugs is good for users, and smaller releases are more sustainable for the maintainer.  For the next release, I propose adding to the existing changes 1 no-risk administrative pull requests, 2 bug-fix pull requests and 2 enhancements.  The functionality changes should only fix defects or make improvements that shouldn't introduce compatibility changes.  The other pull requests only modify the build.  I suggest the remaining open pull requests are pushed off to [1.0.8](/scala/scala-xml/issues?q=milestone:1.0.8) since they require further discussion and investigation.
   
 ## [1.0.6](/scala/scala-xml/releases/tag/v1.0.6)
- - Released on 14-Sep-2016
+ - Released on 20-Sep-2016
  - Administrative:
-   - Requestd Scala compiler update [versions.properties](/scala/scala/blob/2.12.x/versions.properties) to next release of scala-xml in [scala-dev/#227](/scala/scala-dev/issues/227) 
+   - Requested Scala compiler update [versions.properties](/scala/scala/blob/2.12.x/versions.properties) to next release of scala-xml in [scala-dev/#227](/scala/scala-dev/issues/227) 
    - Close [#47](/scala/scala-xml/pull/47) Fixed for 1.0.6 in [#91](/scala/scala-xml/pull/91) instead for fixing [#45](/scala/scala-xml/pull/45)
 
 ## [1.0.7](/scala/scala-xml/issues?q=milestone:1.0.7)
