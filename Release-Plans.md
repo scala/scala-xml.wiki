@@ -8,14 +8,15 @@ Methods exist in GitHub for the project admin to plan releases by tagging pull r
 
 The current proposal documents what has already been merged since the last release on 14-Sep-2016, [1.0.6](/scala/scala-xml/releases/tag/v1.0.6), and then suggests what to do with the open pull requests and issues.
 
-As of 20-Sep-2016, there are
+As of 27-Mar-2017, there are
 
 - 15 open pull requests, 
 - 29 open issues, and
 - master currently contains
+  - 1 enhancement
   - 0 bug-fix pull requests,
-  - 0 refactoring pull requests, and then
-  - 2 administrative (build, doc, ...) pull requests.
+  - 3 refactoring pull requests, and then
+  - 10 administrative (build, doc, ...) pull requests.
 
 ### Discussion:
 
@@ -23,29 +24,29 @@ As of 20-Sep-2016, there are
 
 ## [1.0.7](/scala/scala-xml/issues?q=milestone:1.0.7)
 - Administrative:
- - Bump version in build.sbt (last done in [c09fc07](/scala/scala-xml/commit/c09fc07))
- - After the release, ask Scala compiler to update [versions.properties](/scala/scala/blob/2.12.x/versions.properties) to next release of scala-xml
+  - Bump version in build.sbt (last done in [c09fc07](/scala/scala-xml/commit/c09fc07))
+  - After the release, ask Scala compiler to update [versions.properties](/scala/scala/blob/2.12.x/versions.properties) to next release of scala-xml
  - After the release, bump version for the next release.
   - Update crossScalaVersions to latest
   - Change mimaPreviousVersion in build.sbt to more recent scala-xml
 - Merged
- - Merged [#83](/scala/scala-xml/pull/83) Fix compiler warnings in Scala 2.12
- - Merged [#105](/scala/scala-xml/pull/105) Fix compiler warning introduced by [#59](/scala/scala-xml/pull/59)
- - Merged [#109](/scala/scala-xml/pull/109)
- - Merged [#112](/scala/scala-xml/pull/112)
- - Merged [#124](/scala/scala-xml/pull/124)
- - Merged [#127](/scala/scala-xml/pull/127)
- - Merged [#132](/scala/scala-xml/pull/132)
- - Merged [#134](/scala/scala-xml/pull/134) Update copyright for 2017
- - Merged [#134](/scala/scala-xml/pull/137) Updates to README
+  - Merged [#83](/scala/scala-xml/pull/83) Fix compiler warnings in Scala 2.12
+  - Merged [#105](/scala/scala-xml/pull/105) Fix compiler warning introduced by [#59](/scala/scala-xml/pull/59)
+  - Merged [#109](/scala/scala-xml/pull/109)
+  - Merged [#112](/scala/scala-xml/pull/112)
+  - Merged [#124](/scala/scala-xml/pull/124)
+  - Merged [#127](/scala/scala-xml/pull/127)
+  - Merged [#132](/scala/scala-xml/pull/132)
+  - Merged [#134](/scala/scala-xml/pull/134) Update copyright for 2017
+  - Merged [#134](/scala/scala-xml/pull/137) Updates to README
 - Merge?
- - Merge [#43](/scala/scala-xml/pull/43) Extract attributes from multiple elements [SI-9047](http://issues.scala-lang.org/browse/SI-9047)
- - Merge [#89](/scala/scala-xml/pull/89) `XMLEventReader` does not handle \&apos; properly fix [#72](/scala/scala-xml/pull/72)
- - Merge [#90](/scala/scala-xml/pull/90) Add config for minimizing tags in PrettyPrinter fix [#46](/scala/scala-xml/issue/46) 
- - Merge [#93](/scala/scala-xml/pull/93) Fix [#44](/scala/scala-xml/pull/44) Accept fifth-edition names [SI-9060](http://issues.scala-lang.org/browse/SI-9060)
+  - Merge [#43](/scala/scala-xml/pull/43) Extract attributes from multiple elements [SI-9047](http://issues.scala-lang.org/browse/SI-9047)
+  - Merge [#89](/scala/scala-xml/pull/89) `XMLEventReader` does not handle \&apos; properly fix [#72](/scala/scala-xml/pull/72)
+  - Merge [#90](/scala/scala-xml/pull/90) Add config for minimizing tags in PrettyPrinter fix [#46](/scala/scala-xml/issue/46) 
+  - Merge [#93](/scala/scala-xml/pull/93) Fix [#44](/scala/scala-xml/pull/44) Accept fifth-edition names [SI-9060](http://issues.scala-lang.org/browse/SI-9060)
 - Close?
- - Close [#44](/scala/scala-xml/pull/44) Fixed by [#93](/scala/scala-xml/pull/93)
- - Close [#85](/scala/scala-xml/pull/85) Use [#89](/scala/scala-xml/pull/89) instead for fixing [#72](/scala/scala-xml/issue/72)
+  - Close [#44](/scala/scala-xml/pull/44) Fixed by [#93](/scala/scala-xml/pull/93)
+  - Close [#85](/scala/scala-xml/pull/85) Use [#89](/scala/scala-xml/pull/89) instead for fixing [#72](/scala/scala-xml/issue/72)
 
 ## Past releases
 
