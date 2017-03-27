@@ -10,22 +10,16 @@ The current proposal documents what has already been merged since the last relea
 
 As of 20-Sep-2016, there are
 
-- 12 open pull requests, 
-- 23 open issues, and
+- 15 open pull requests, 
+- 29 open issues, and
 - master currently contains
   - 0 bug-fix pull requests,
   - 0 refactoring pull requests, and then
-  - 0 administrative (build, doc, ...) pull requests.
+  - 2 administrative (build, doc, ...) pull requests.
 
 ### Discussion:
 
-- [@ashawley](/ashawley): The motivation should be to reduce the risk and the scope of any possible regression by spreading changes across multiple releases, rather than including as much as possible in any single release.  Fewer bugs is good for users, and smaller releases are more sustainable for the maintainer.  For the next release, I propose adding to the existing changes 1 no-risk administrative pull requests, 2 bug-fix pull requests and 2 enhancements.  The functionality changes should only fix defects or make improvements that shouldn't introduce compatibility changes.  The other pull requests only modify the build.  I suggest the remaining open pull requests are pushed off to [1.0.8](/scala/scala-xml/issues?q=milestone:1.0.8) since they require further discussion and investigation.
-  
-## [1.0.6](/scala/scala-xml/releases/tag/v1.0.6)
- - Released on 20-Sep-2016
- - Administrative:
-   - Requested Scala compiler update [versions.properties](/scala/scala/blob/2.12.x/versions.properties) to next release of scala-xml in [scala-dev/#227](/scala/scala-dev/issues/227) 
-   - Close [#47](/scala/scala-xml/pull/47) Fixed for 1.0.6 in [#91](/scala/scala-xml/pull/91) instead for fixing [#45](/scala/scala-xml/pull/45)
+- [@ashawley](/ashawley): The motivation should be to reduce the risk and the scope of any possible regression by spreading changes across multiple releases, rather than including as much as possible in any single release.  Fewer bugs is good for users, and smaller releases are more sustainable for the maintainer.  For the next release, the Scala.js is a big change for the library but it shouldn't affect JVM users.  I propose adding to the existing changes some low-risk administrative pull requests, bug-fix pull requests.  The functionality changes should only fix defects or make improvements that shouldn't introduce compatibility changes.  The other pull requests only modify the build.  I suggest the remaining open pull requests are pushed off to [1.0.8](/scala/scala-xml/issues?q=milestone:1.0.8) since they require further discussion and investigation.
 
 ## [1.0.7](/scala/scala-xml/issues?q=milestone:1.0.7)
 - Administrative:
@@ -34,9 +28,18 @@ As of 20-Sep-2016, there are
  - After the release, bump version for the next release.
   - Update crossScalaVersions to latest
   - Change mimaPreviousVersion in build.sbt to more recent scala-xml
+- Merged
+ - Merged [#83](/scala/scala-xml/pull/83) Fix compiler warnings in Scala 2.12
+ - Merged [#105](/scala/scala-xml/pull/105) Fix compiler warning introduced by [#59](/scala/scala-xml/pull/59)
+ - Merged [#109](/scala/scala-xml/pull/109)
+ - Merged [#112](/scala/scala-xml/pull/112)
+ - Merged [#124](/scala/scala-xml/pull/124)
+ - Merged [#127](/scala/scala-xml/pull/127)
+ - Merged [#132](/scala/scala-xml/pull/132)
+ - Merged [#134](/scala/scala-xml/pull/134) Update copyright for 2017
+ - Merged [#134](/scala/scala-xml/pull/137) Updates to README
 - Merge?
  - Merge [#43](/scala/scala-xml/pull/43) Extract attributes from multiple elements [SI-9047](http://issues.scala-lang.org/browse/SI-9047)
- - Merge [#83](/scala/scala-xml/pull/83) Fix compiler warning introduced by [#59](/scala/scala-xml/pull/59)
  - Merge [#89](/scala/scala-xml/pull/89) `XMLEventReader` does not handle \&apos; properly fix [#72](/scala/scala-xml/pull/72)
  - Merge [#90](/scala/scala-xml/pull/90) Add config for minimizing tags in PrettyPrinter fix [#46](/scala/scala-xml/issue/46) 
  - Merge [#93](/scala/scala-xml/pull/93) Fix [#44](/scala/scala-xml/pull/44) Accept fifth-edition names [SI-9060](http://issues.scala-lang.org/browse/SI-9060)
