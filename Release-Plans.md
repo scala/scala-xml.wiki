@@ -44,6 +44,12 @@ As of 27-Mar-2017, there are
   - Merge [#89](/scala/scala-xml/pull/89) `XMLEventReader` does not handle \&apos; properly fix [#72](/scala/scala-xml/pull/72)
   - Merge [#90](/scala/scala-xml/pull/90) Add config for minimizing tags in PrettyPrinter fix [#46](/scala/scala-xml/issue/46) 
   - Merge [#93](/scala/scala-xml/pull/93) Fix [#44](/scala/scala-xml/pull/44) Accept fifth-edition names [SI-9060](http://issues.scala-lang.org/browse/SI-9060)
+  - Merge [#110](/scala/scala-xml/pull/110) Add Scalacheck
+  - Merge [#117](/scala/scala-xml/pull/117) Fix [#115](/scala/scala-xml/pull/115) NodeBuffer.toString
+  - Merge [#119](/scala/scala-xml/pull/119) Fix [#118](/scala/scala-xml/pull/44) Fix Scaladoc links to Scala standard library
+  - Merge [#122](/scala/scala-xml/pull/122) Change default encoding in XML.save to UTF-8
+  - Merge [#136](/scala/scala-xml/pull/136) Fix lock contention by removing lazy val in MetaData.normalize
+
 - Close?
   - Close [#44](/scala/scala-xml/pull/44) Fixed by [#93](/scala/scala-xml/pull/93)
   - Close [#85](/scala/scala-xml/pull/85) Use [#89](/scala/scala-xml/pull/89) instead for fixing [#72](/scala/scala-xml/issue/72)
