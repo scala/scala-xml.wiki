@@ -1,6 +1,6 @@
-####Welcome to the scala-xml, community driven XML library for Scala!
+## Welcome to the scala-xml, community driven XML library for Scala!
 
-#####For Users
+### For Users
 
 * Introduction
 
@@ -18,7 +18,7 @@
     * `Text` is a node holding just text. For example, the "stuff" part of `<a>stuff</a>` is of class `Text`.
     * `NodeSeq` holds a sequence of nodes. Many methods in the XML library process `NodeSeq`s in places you might expect them to process individual `Node`s. You can still use such methods with individual `Node`s, however, since `Node` extends from `NodeSeq`. This may sound weird, but it works out well for XML. You can think of an individual `Node` as a one-element `NodeSeq`.
 
-#####For Contributors
+### For Contributors
 
 * Introduction 
 * Getting started
