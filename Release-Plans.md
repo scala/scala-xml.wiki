@@ -8,7 +8,7 @@ Methods exist in GitHub for the project admin to plan releases by tagging pull r
 
 The current proposal documents what has already been merged since the last release on 14-Sep-2016, [1.0.6](/scala/scala-xml/releases/tag/v1.0.6), and then suggests what to do with the open pull requests and issues.
 
-As of 27-Mar-2017, there are
+As of 09-Apr-2017, there are
 
 - 15 open pull requests, 
 - 29 open issues, and
@@ -20,7 +20,7 @@ As of 27-Mar-2017, there are
 
 ### Discussion:
 
-- [@ashawley](/ashawley): The motivation should be to reduce the risk and the scope of any possible regression by spreading changes across multiple releases, rather than including as much as possible in any single release.  Fewer bugs is good for users, and smaller releases are more sustainable for the maintainer.  For the next release, the Scala.js is a big change for the library but it shouldn't affect JVM users.  I propose adding to the existing changes some low-risk administrative pull requests, bug-fix pull requests.  The functionality changes should only fix defects or make improvements that shouldn't introduce compatibility changes.  The other pull requests only modify the build.  I suggest the remaining open pull requests are pushed off to [1.0.8](/scala/scala-xml/issues?q=milestone:1.0.8) since they require further discussion and investigation.
+- [@ashawley](/ashawley): The motivation should be to reduce the risk and the scope of any possible regression by spreading changes across multiple releases, rather than including as much as possible in any single release.  Fewer bugs is good for users, and smaller releases are more sustainable for the maintainer.  For the next release, the Scala.js is a big change for the library but it shouldn't affect JVM users.  I propose adding to the existing changes some low-risk administrative and bug-fix pull requests.  The functionality changes should only fix defects or make improvements that shouldn't introduce compatibility changes.  The other pull requests only modify the build.  I suggest the remaining open pull requests are pushed off to [1.0.8](/scala/scala-xml/issues?q=milestone:1.0.8) since they require further discussion and investigation.
 
 ## [1.0.7](/scala/scala-xml/issues?q=milestone:1.0.7)
 - Administrative:
@@ -32,11 +32,11 @@ As of 27-Mar-2017, there are
 - Merged
   - Merged [#83](/scala/scala-xml/pull/83) Fix compiler warnings in Scala 2.12
   - Merged [#105](/scala/scala-xml/pull/105) Fix compiler warning introduced by [#59](/scala/scala-xml/pull/59)
-  - Merged [#109](/scala/scala-xml/pull/109)
-  - Merged [#112](/scala/scala-xml/pull/112)
-  - Merged [#124](/scala/scala-xml/pull/124)
-  - Merged [#127](/scala/scala-xml/pull/127)
-  - Merged [#132](/scala/scala-xml/pull/132)
+  - Merged [#109](/scala/scala-xml/pull/109) Add Scala.js support
+  - Merged [#112](/scala/scala-xml/pull/112) Disable JVM forking in test
+  - Merged [#124](/scala/scala-xml/pull/124) Upgrade to SBT 0.13.13
+  - Merged [#127](/scala/scala-xml/pull/127) Update to Scala 2.12
+  - Merged [#132](/scala/scala-xml/pull/132) Enable caching in Travis builds
   - Merged [#134](/scala/scala-xml/pull/134) Update copyright for 2017
   - Merged [#134](/scala/scala-xml/pull/137) Updates to README
 - Merge?
@@ -49,7 +49,6 @@ As of 27-Mar-2017, there are
   - Merge [#119](/scala/scala-xml/pull/119) Fix [#118](/scala/scala-xml/pull/44) Fix Scaladoc links to Scala standard library
   - Merge [#122](/scala/scala-xml/pull/122) Change default encoding in XML.save to UTF-8
   - Merge [#136](/scala/scala-xml/pull/136) Fix lock contention by removing lazy val in MetaData.normalize
-
 - Close?
   - Close [#44](/scala/scala-xml/pull/44) Fixed by [#93](/scala/scala-xml/pull/93)
   - Close [#85](/scala/scala-xml/pull/85) Use [#89](/scala/scala-xml/pull/89) instead for fixing [#72](/scala/scala-xml/issue/72)
