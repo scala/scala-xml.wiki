@@ -1,5 +1,11 @@
 ## Welcome to the scala-xml, community driven XML library for Scala!
 
+[[Portada (español)|Portada]] -
+[[Početna strana (Bosanski)|Početna strana]] -
+[[대문 (한국어)|대문]] - 
+[[Principal (Português Brasil)|Principal]] -
+[[Strona główna (Polski)|Strona główna]]
+
 ### For Users
 
 * Introduction
