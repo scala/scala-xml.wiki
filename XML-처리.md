@@ -53,6 +53,3 @@ object XMLTest2 extends App {
 ### 데이터 바인딩 ###
 많은 경우엔 처리를 원하는 XML 문서에 해당하는 DTD를 알고 있고, 이를 처리할 특화된 스칼라 클래스를 생성해서 XML을 파싱하고 저장하고 싶은 상황이 발생할 수 있다. 스칼라는 DTD를 변환해 여러분을 위한 모든 동작을 수행할 스칼라 클래스 정의 집합을 만들어주는, 실용적이고 쓰기 편한 도구를 포함하고 있다.
 schema2src 도구에 관한 문서와 예제는 Burak의 [스칼라 XML 도서 원고](http://burak.emir.googlepages.com/scalaxbook.docbk.html)를 참고하자.
-
-
-윤창석, 이한욱 옮김
