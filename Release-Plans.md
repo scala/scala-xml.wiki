@@ -8,9 +8,9 @@ Methods exist in GitHub for the project admin to plan releases by tagging pull r
 
 The current proposal documents what has already been merged since the last release on 14-Sep-2016, [1.0.6](/scala/scala-xml/releases/tag/v1.0.6), and then suggests what to do with the open pull requests and issues.
 
-As of 09-Apr-2017, there are
+As of 21-Apr-2017, there are
 
-- 15 open pull requests, 
+- 17 open pull requests, 
 - 29 open issues, and
 - master currently contains
   - 1 enhancement
@@ -24,7 +24,7 @@ As of 09-Apr-2017, there are
 
 ## [1.0.7](/scala/scala-xml/issues?q=milestone:1.0.7)
 - Administrative:
-  - Bump version in build.sbt (last done in [c09fc07](/scala/scala-xml/commit/c09fc07))
+  - Merge [#141](/scala/scala-xml/pull/141) Bump version in build.sbt (last done in [c09fc07](/scala/scala-xml/commit/c09fc07))
   - After the release, ask Scala compiler to update [versions.properties](/scala/scala/blob/2.12.x/versions.properties) to next release of scala-xml
  - After the release, bump version for the next release.
   - Update crossScalaVersions to latest
