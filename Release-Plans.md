@@ -56,19 +56,19 @@ As of 09-Apr-2017, there are
 ## Past releases
 
 - [1.0.0 release notes](/scala/scala-xml/releases/tag/v1.0.0)
- - [1.0.0 milestone](/scala/scala-xml/issues?q=milestone%3A1.0.0)
+  - [1.0.0 milestone](/scala/scala-xml/issues?q=milestone%3A1.0.0)
 - [1.0.1 release notes](/scala/scala-xml/releases/tag/v1.0.1)
- - [1.0.1 milestone](/scala/scala-xml/issues?q=milestone%3A1.0.1)
+  - [1.0.1 milestone](/scala/scala-xml/issues?q=milestone%3A1.0.1)
 - [1.0.2 release notes](/scala/scala-xml/releases/tag/v1.0.2)
- - [1.0.2 milestone](/scala/scala-xml/issues?q=milestone%3A1.0.2)
+  - [1.0.2 milestone](/scala/scala-xml/issues?q=milestone%3A1.0.2)
 - [1.0.3 release notes](/scala/scala-xml/releases/tag/v1.0.3)
- - [1.0.3 milestone](/scala/scala-xml/issues?q=milestone%3A1.0.3)
+  - [1.0.3 milestone](/scala/scala-xml/issues?q=milestone%3A1.0.3)
 - [1.0.4 release notes](/scala/scala-xml/releases/tag/v1.0.4)
- - [1.0.4 milestone](/scala/scala-xml/issues?q=milestone%3A1.0.4)
+  - [1.0.4 milestone](/scala/scala-xml/issues?q=milestone%3A1.0.4)
 - [1.0.5 release notes](/scala/scala-xml/releases/tag/v1.0.5)
- - [1.0.5 milestone](/scala/scala-xml/issues?q=milestone%3A1.0.5)
+  - [1.0.5 milestone](/scala/scala-xml/issues?q=milestone%3A1.0.5)
 - [1.0.6 release notes](/scala/scala-xml/releases/tag/v1.0.6)
- - [1.0.6 milestone](/scala/scala-xml/issues?q=milestone%3A1.0.6)
+  - [1.0.6 milestone](/scala/scala-xml/issues?q=milestone%3A1.0.6)
 
 www.github.com/scala/scala-xml/milestones
 
