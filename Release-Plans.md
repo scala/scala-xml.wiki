@@ -8,15 +8,15 @@ Methods exist in GitHub for the project admin to plan releases by tagging pull r
 
 The current proposal documents what has already been merged since the last release on 14-Sep-2016, [1.0.6](/scala/scala-xml/releases/tag/v1.0.6), and then suggests what to do with the open pull requests and issues.
 
-As of 21-Apr-2017, there are
+As of 16-Jun-2017, there are
 
-- 17 open pull requests, 
-- 29 open issues, and
+- 6 open pull requests, 
+- 22 open issues, and
 - master currently contains
-  - 1 enhancement
-  - 0 bug-fix pull requests,
-  - 3 refactoring pull requests, and then
-  - 10 administrative (build, doc, ...) pull requests.
+  - 3 enhancement
+  - 4 bug-fix pull requests,
+  - 1 refactoring pull requests, and then
+  - 11 administrative (build, doc, ...) pull requests.
 
 ### Discussion:
 
@@ -31,27 +31,37 @@ As of 21-Apr-2017, there are
   - Change mimaPreviousVersion in build.sbt to more recent scala-xml
 - Merged
   - Merged [#83](/scala/scala-xml/pull/83) Fix compiler warnings in Scala 2.12
+  - Merged [#89](/scala/scala-xml/pull/89) `XMLEventReader` does not handle \&apos; properly fix [#72](/scala/scala-xml/pull/72)
+  - Merged [#90](/scala/scala-xml/pull/90) Add config for minimizing tags in PrettyPrinter fix [#46](/scala/scala-xml/issue/46) 
+  - Merged [#93](/scala/scala-xml/pull/93) Fix [#44](/scala/scala-xml/pull/44) Accept fifth-edition names [SI-9060](http://issues.scala-lang.org/browse/SI-9060)
+  - Merged [#102](/scala/scala-xml/pull/102) Revert imperative Utility.escape
   - Merged [#105](/scala/scala-xml/pull/105) Fix compiler warning introduced by [#59](/scala/scala-xml/pull/59)
   - Merged [#109](/scala/scala-xml/pull/109) Add Scala.js support
   - Merged [#112](/scala/scala-xml/pull/112) Disable JVM forking in test
+  - Merged [#117](/scala/scala-xml/pull/117) Fix [#115](/scala/scala-xml/pull/115) NodeBuffer.toString
+  - Merged [#119](/scala/scala-xml/pull/119) Fix [#118](/scala/scala-xml/pull/44) Fix Scaladoc links to Scala standard library
+  - Merged [#122](/scala/scala-xml/pull/122) Change default encoding in XML.save to UTF-8
   - Merged [#124](/scala/scala-xml/pull/124) Upgrade to SBT 0.13.13
   - Merged [#127](/scala/scala-xml/pull/127) Update to Scala 2.12
+  - Merged [#131](/scala/scala-xml/pull/131) Update Scala.js to 0.6.14
   - Merged [#132](/scala/scala-xml/pull/132) Enable caching in Travis builds
   - Merged [#134](/scala/scala-xml/pull/134) Update copyright for 2017
-  - Merged [#134](/scala/scala-xml/pull/137) Updates to README
+  - Merged [#136](/scala/scala-xml/pull/136) Fix lock contention by removing lazy val in MetaData.normalize
+  - Merged [#137](/scala/scala-xml/pull/137) Updates to README
+  - Merged [#139](/scala/scala-xml/pull/139) Updates to README
 - Merge?
   - Merge [#43](/scala/scala-xml/pull/43) Extract attributes from multiple elements [SI-9047](http://issues.scala-lang.org/browse/SI-9047)
-  - Merge [#89](/scala/scala-xml/pull/89) `XMLEventReader` does not handle \&apos; properly fix [#72](/scala/scala-xml/pull/72)
-  - Merge [#90](/scala/scala-xml/pull/90) Add config for minimizing tags in PrettyPrinter fix [#46](/scala/scala-xml/issue/46) 
-  - Merge [#93](/scala/scala-xml/pull/93) Fix [#44](/scala/scala-xml/pull/44) Accept fifth-edition names [SI-9060](http://issues.scala-lang.org/browse/SI-9060)
   - Merge [#110](/scala/scala-xml/pull/110) Add Scalacheck
-  - Merge [#117](/scala/scala-xml/pull/117) Fix [#115](/scala/scala-xml/pull/115) NodeBuffer.toString
-  - Merge [#119](/scala/scala-xml/pull/119) Fix [#118](/scala/scala-xml/pull/44) Fix Scaladoc links to Scala standard library
-  - Merge [#122](/scala/scala-xml/pull/122) Change default encoding in XML.save to UTF-8
-  - Merge [#136](/scala/scala-xml/pull/136) Fix lock contention by removing lazy val in MetaData.normalize
+  - Merge [#113](/scala/scala-xml/pull/113) Fix whitespace trim in Utility
+  - Merge [#140](/scala/scala-xml/pull/140) Fix space insertion between entities
+- Closed
+  - Closed [#8](/scala/scala-xml/pull/8) CI integration
+  - Closed [#44](/scala/scala-xml/pull/44) Fixed by [#93](/scala/scala-xml/pull/93)
+  - Closed [#49](/scala/scala-xml/pull/44) Fixed by [#109](/scala/scala-xml/pull/109) need to publish Scala.js
+  - Closed [#149](/scala/scala-xml/pull/149) Fix maven badges
+  - Closed [#85](/scala/scala-xml/pull/85) Use [#89](/scala/scala-xml/pull/89) instead for fixing [#72](/scala/scala-xml/issue/72)
 - Close?
-  - Close [#44](/scala/scala-xml/pull/44) Fixed by [#93](/scala/scala-xml/pull/93)
-  - Close [#85](/scala/scala-xml/pull/85) Use [#89](/scala/scala-xml/pull/89) instead for fixing [#72](/scala/scala-xml/issue/72)
+  - Close [#118](/scala/scala-xml/pull/118) Fixed by [#119](/scala/scala-xml/pull/119)
 
 ## Past releases
 
