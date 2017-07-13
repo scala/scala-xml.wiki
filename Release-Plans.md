@@ -14,9 +14,9 @@ As of 12-Jul-2017, there are
 - 22 open issues, and
 - master currently contains
   - 3 enhancement
-  - 4 bug-fix pull requests,
-  - 1 refactoring pull requests, and then
-  - 11 administrative (build, doc, ...) pull requests.
+  - 6 bug-fix pull requests,
+  - 2 refactoring pull requests, and then
+  - 16 administrative (build, doc, ...) pull requests.
 
 ### Discussion:
 
@@ -57,15 +57,14 @@ As of 12-Jul-2017, there are
   - Merged [#146](/scala/scala-xml/pull/146) Fix scaladoc warnings for JDK
   - Merged [#148](/scala/scala-xml/pull/148) More warnings from Scala 2.12 warning
   - Merged [#150](/scala/scala-xml/pull/150) Convert uses of mutable.Stack to List vars
-    - The following members are affected on scala.xml.parsing.FactoryAdapter
-      - attribStack
-      - hStack
-      - tagStack
-      - scopeStack
-    - Which affects:
-      - scala.xml.parsing.NoBindingFactoryAdapter class
-      - scala.xml.factory.XMLLoader.adapter member
-  - Merged [#150](/scala/scala-xml/pull/150) Remove unused imports for Scala 2.12 linting
+    - The following members are affected in the abstract class `scala.xml.parsing.FactoryAdapter`
+      - `attribStack`
+      - `hStack`
+      - `tagStack`
+      - `scopeStack`
+    - Which also affects:
+      - `scala.xml.parsing.NoBindingFactoryAdapter` implemented class
+      - `scala.xml.factory.XMLLoader.adapter` static member
 - Merge?
   - Merge [#43](/scala/scala-xml/pull/43) Extract attributes from multiple elements [SI-9047](http://issues.scala-lang.org/browse/SI-9047)
   - Merge [#110](/scala/scala-xml/pull/110) Add Scalacheck
