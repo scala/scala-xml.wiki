@@ -8,7 +8,7 @@ Methods exist in GitHub for the project admin to plan releases by tagging pull r
 
 The current proposal documents what has already been merged since the last release on 14-Sep-2016, [1.0.6](/scala/scala-xml/releases/tag/v1.0.6), and then suggests what to do with the open pull requests and issues.
 
-As of 16-Jun-2017, there are
+As of 12-Jul-2017, there are
 
 - 6 open pull requests, 
 - 22 open issues, and
@@ -42,13 +42,30 @@ As of 16-Jun-2017, there are
   - Merged [#119](/scala/scala-xml/pull/119) Fix [#118](/scala/scala-xml/pull/44) Fix Scaladoc links to Scala standard library
   - Merged [#122](/scala/scala-xml/pull/122) Change default encoding in XML.save to UTF-8
   - Merged [#124](/scala/scala-xml/pull/124) Upgrade to SBT 0.13.13
+  - Merged [#126](/scala/scala-xml/pull/126) Fix sbt exclude rule of compiler circular dependency
   - Merged [#127](/scala/scala-xml/pull/127) Update to Scala 2.12
   - Merged [#131](/scala/scala-xml/pull/131) Update Scala.js to 0.6.14
   - Merged [#132](/scala/scala-xml/pull/132) Enable caching in Travis builds
+  - Merged [#133](/scala/scala-xml/pull/133) Revise changes to test suite for Scala.js
   - Merged [#134](/scala/scala-xml/pull/134) Update copyright for 2017
   - Merged [#136](/scala/scala-xml/pull/136) Fix lock contention by removing lazy val in MetaData.normalize
   - Merged [#137](/scala/scala-xml/pull/137) Updates to README
   - Merged [#139](/scala/scala-xml/pull/139) Updates to README
+  - Merged [#143](/scala/scala-xml/pull/143) Remove unused imports for Scala 2.12 linting
+  - Merged [#141](/scala/scala-xml/pull/144) Updates to README
+  - Merged [#145](/scala/scala-xml/pull/145) Update build of version tags in Travis with sbt-scala-module
+  - Merged [#146](/scala/scala-xml/pull/146) Fix scaladoc warnings for JDK
+  - Merged [#148](/scala/scala-xml/pull/148) More warnings from Scala 2.12 warning
+  - Merged [#150](/scala/scala-xml/pull/150) Convert uses of mutable.Stack to List vars
+    - The following members are affected on scala.xml.parsing.FactoryAdapter
+      - attribStack
+      - hStack
+      - tagStack
+      - scopeStack
+    - Which affects:
+      - scala.xml.parsing.NoBindingFactoryAdapter class
+      - scala.xml.factory.XMLLoader.adapter member
+  - Merged [#150](/scala/scala-xml/pull/150) Remove unused imports for Scala 2.12 linting
 - Merge?
   - Merge [#43](/scala/scala-xml/pull/43) Extract attributes from multiple elements [SI-9047](http://issues.scala-lang.org/browse/SI-9047)
   - Merge [#110](/scala/scala-xml/pull/110) Add Scalacheck
