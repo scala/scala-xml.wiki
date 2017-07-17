@@ -31,16 +31,16 @@ As of 12-Jul-2017, there are
   - Change mimaPreviousVersion in build.sbt to more recent scala-xml
 - Merged
   - Merged [#83](/scala/scala-xml/pull/83) Fix compiler warnings in Scala 2.12
-  - Merged [#89](/scala/scala-xml/pull/89) `XMLEventReader` does not handle \&apos; properly fix [#72](/scala/scala-xml/pull/72)
-  - Merged [#90](/scala/scala-xml/pull/90) Add config for minimizing tags in PrettyPrinter fix [#46](/scala/scala-xml/issue/46) 
+  - Merged [#89](/scala/scala-xml/pull/89) `XMLEventReader` does not handle \&apos; properly fix [#72](/scala/scala-xml/issues/72)
+  - Merged [#90](/scala/scala-xml/pull/90) Add config for minimizing tags in PrettyPrinter fix [#46](/scala/scala-xml/issues/46) 
   - Merged [#93](/scala/scala-xml/pull/93) Fix [#44](/scala/scala-xml/pull/44) Accept fifth-edition names [SI-9060](http://issues.scala-lang.org/browse/SI-9060)
   - Merged [#102](/scala/scala-xml/pull/102) Revert imperative Utility.escape
   - Merged [#105](/scala/scala-xml/pull/105) Fix compiler warning introduced by [#59](/scala/scala-xml/pull/59)
-  - Merged [#109](/scala/scala-xml/pull/109) Add Scala.js support
+  - Merged [#109](/scala/scala-xml/pull/109) Add Scala.js support fixes [#49](/scala/scala-xml/issues/49)
   - Merged [#112](/scala/scala-xml/pull/112) Disable JVM forking in test
-  - Merged [#117](/scala/scala-xml/pull/117) Fix [#115](/scala/scala-xml/pull/115) NodeBuffer.toString
-  - Merged [#119](/scala/scala-xml/pull/119) Fix [#118](/scala/scala-xml/pull/44) Fix Scaladoc links to Scala standard library
-  - Merged [#122](/scala/scala-xml/pull/122) Change default encoding in XML.save to UTF-8
+  - Merged [#117](/scala/scala-xml/pull/117) Fix [#115](/scala/scala-xml/issues/115) NodeBuffer.toString
+  - Merged [#119](/scala/scala-xml/pull/119) Fix [#118](/scala/scala-xml/issues/118) Scaladoc links to Scala standard library
+  - Merged [#122](/scala/scala-xml/pull/122) Fix [#121](/scala/scala-xml/issues/121) Change default encoding in XML.save to UTF-8
   - Merged [#124](/scala/scala-xml/pull/124) Upgrade to SBT 0.13.13
   - Merged [#126](/scala/scala-xml/pull/126) Fix sbt exclude rule of compiler circular dependency
   - Merged [#127](/scala/scala-xml/pull/127) Update to Scala 2.12
