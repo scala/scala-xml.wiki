@@ -16,7 +16,7 @@ As of 12-Jul-2017, there are
   - 3 enhancement
   - 6 bug-fix pull requests,
   - 2 refactoring pull requests, and then
-  - 16 administrative (build, doc, ...) pull requests.
+  - 17 administrative (build, doc, ...) pull requests.
 
 ### Discussion:
 
@@ -65,6 +65,7 @@ As of 12-Jul-2017, there are
     - Which also affects:
       - `scala.xml.parsing.NoBindingFactoryAdapter` implemented class
       - `scala.xml.factory.XMLLoader.adapter` static member
+  - Merged [#153](/scala/scala-xml/pull/153) Update sbt-scala-module to 1.0.12
 - Merge?
   - Merge [#43](/scala/scala-xml/pull/43) Extract attributes from multiple elements [SI-9047](http://issues.scala-lang.org/browse/SI-9047)
   - Merge [#110](/scala/scala-xml/pull/110) Add Scalacheck
