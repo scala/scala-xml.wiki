@@ -8,21 +8,21 @@ Methods exist in GitHub for the project admin to plan releases by tagging pull r
 
 The current proposal documents what has already been merged since the last release on 14-Sep-2016, [1.0.6](/scala/scala-xml/releases/tag/v1.0.6), and then suggests what to do with the open pull requests and issues.
 
-As of 12-Jul-2017, there are
+As of 6-Oct-2017, there are
 
 - 6 open pull requests, 
-- 22 open issues, and
+- 24 open issues, and
 - master currently contains
   - 3 enhancement
-  - 6 bug-fix pull requests,
-  - 2 refactoring pull requests, and then
-  - 17 administrative (build, doc, ...) pull requests.
+  - 7 bug-fix pull requests,
+  - 1 refactoring pull requests, and then
+  - 18 administrative (build, doc, ...) pull requests.
 
 ### Discussion:
 
-- [@ashawley](/ashawley): The motivation should be to reduce the risk and the scope of any possible regression by spreading changes across multiple releases, rather than including as much as possible in any single release.  Fewer bugs is good for users, and smaller releases are more sustainable for the maintainer.  For the next release, the Scala.js is a big change for the library but it shouldn't affect JVM users.  I propose adding to the existing changes some low-risk administrative and bug-fix pull requests.  The functionality changes should only fix defects or make improvements that shouldn't introduce compatibility changes.  The other pull requests only modify the build.  I suggest the remaining open pull requests are pushed off to [1.0.8](/scala/scala-xml/issues?q=milestone:1.0.8) since they require further discussion and investigation.
+- [@ashawley](/ashawley): The motivation should be to reduce the risk and the scope of any possible regression by spreading changes across multiple releases, rather than including as much as possible in any single release.  Fewer bugs is good for users, and smaller releases are more sustainable for the maintainer.  For the next release, the Scala.js is a big change for the library but it shouldn't affect JVM users.  I propose adding to the existing changes some low-risk administrative and bug-fix pull requests.  Currently, the functionality changes should only fix defects or make improvements, and compatibility changes will trigger a minor version increment.  I suggest the remaining open pull requests are pushed off to [1.1.1](/scala/scala-xml/issues?q=milestone:1.1.1) since they require further discussion and investigation.
 
-## [1.0.7](/scala/scala-xml/issues?q=milestone:1.0.7)
+## [1.1.0](/scala/scala-xml/issues?q=milestone:1.1.0)
 - Administrative:
   - Merge [#141](/scala/scala-xml/pull/141) Bump version in build.sbt (last done in [c09fc07](/scala/scala-xml/commit/c09fc07))
   - After the release, ask Scala compiler to update [versions.properties](/scala/scala/blob/2.12.x/versions.properties) to next release of scala-xml
@@ -56,16 +56,9 @@ As of 12-Jul-2017, there are
   - Merged [#145](/scala/scala-xml/pull/145) Update build of version tags in Travis with sbt-scala-module
   - Merged [#146](/scala/scala-xml/pull/146) Fix scaladoc warnings for JDK
   - Merged [#148](/scala/scala-xml/pull/148) More warnings from Scala 2.12 warning
-  - Merged [#150](/scala/scala-xml/pull/150) Convert uses of mutable.Stack to List vars
-    - The following members are affected in the abstract class `scala.xml.parsing.FactoryAdapter`
-      - `attribStack`
-      - `hStack`
-      - `tagStack`
-      - `scopeStack`
-    - Which also affects:
-      - `scala.xml.parsing.NoBindingFactoryAdapter` implemented class
-      - `scala.xml.factory.XMLLoader.adapter` static member
   - Merged [#153](/scala/scala-xml/pull/153) Update sbt-scala-module to 1.0.12
+  - Merged [#155](/scala/scala-xml/pull/155) Fix [#154](/scala/scala-xml/issues/154) NodeSeq serialization
+  - Merged [#162](/scala/scala-xml/pull/162) Updates to README
 - Merge?
   - Merge [#43](/scala/scala-xml/pull/43) Extract attributes from multiple elements [SI-9047](http://issues.scala-lang.org/browse/SI-9047)
   - Merge [#110](/scala/scala-xml/pull/110) Add Scalacheck
