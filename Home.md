@@ -13,6 +13,7 @@ This page in other languages:
 * [[Introduction]]
 * [[Getting started]]
 * [[XML Processing]]
+* [[XML validation]]
 
 ### For Contributors
 
