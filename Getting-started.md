@@ -37,3 +37,20 @@ Finding the text of an XML element by its id
 To open XML from files use `scala.xml.XML`:
 
     val books = scala.xml.XML.loadFile("books.xml")
+
+To write XML to a file:
+
+    scala.xml.XML.save("books.xml", books)
+
+To format XML use the `scala.xml.PrettyPrinter` to configure the line length and indentation level:
+
+    val pp = new scala.xml.PrettyPrinter(24, 4)
+    pp.format(books)
+    <books>
+        <book id="b1615">
+            Don Quixote
+        </book>
+        <book id="b1867">
+            War and Peace
+        </book>
+    </books>
