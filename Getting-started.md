@@ -34,6 +34,50 @@ Finding the text of an XML element by its id
     val quixote = (books \ "book").find(book => (book \@ "id") == "b1615").map(_.text)
     quixote: Option[String] = Some(Don Quixote)
 
+Most operations on collections can use Scala's for-comprehension.  For example, consider the following XML data representing a purchase order:
+
+    <?xml version="1.0"?>
+    <purchaseOrder orderDate="1999-10-20">
+      <shipTo country="US">
+        <name>Alice Smith</name> <street>123 Maple Street</street>
+        <city>Mill Valley</city> <state>CA</state> <zip>90952</zip>
+      </shipTo>
+      <billTo country="US">
+        <name>Robert Smith</name> <street>8 Oak Avenue</street>
+        <city>Old Town</city> <state>PA</state> <zip>95819</zip>
+      </billTo>
+      <comment>Hurry, my lawn is going wild!</comment>
+      <items>
+        <item partNum="872-AA">
+          <productName>Lawnmower</productName> <quantity>1</quantity>
+          <USPrice>148.95</USPrice> <comment>Confirm this is electric</comment>
+        </item>
+        <item partNum="926-AA">
+          <productName>Baby Monitor</productName> <quantity>1</quantity>
+        <USPrice>39.98</USPrice> <shipDate>1999-05-21</shipDate>
+        </item>
+      </items>
+    </purchaseOrder>
+
+This example is derived from similar code in the article "Scalable Programming Abstractions for XML Services" by Burak Emir, Sebastian Maneth and Martin Odersky.  Here a file is loaded, and prices are retrieved for each item and summed together.
+
+    val doc = XML.loadFile("po.xml")
+    var total = BigDecimal(0).setScale(2, scala.math.BigDecimal.RoundingMode.HALF_UP)
+    for {
+      item  <- doc \\ "item"
+      price <- item \ "USPrice"
+    } yield {
+      println("partnum: " + item \@ "partNum")
+      total += price.text.toDouble
+    }
+    println(s"Grand total " + total)
+
+The program will output:
+
+    partnum: 872-AA
+    partnum: 926-AA
+    Grand total 188.93
+
 To open XML from files use `scala.xml.XML`:
 
     val books = scala.xml.XML.loadFile("books.xml")
