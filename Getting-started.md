@@ -98,3 +98,102 @@ To format XML use the `scala.xml.PrettyPrinter` to configure the line length and
             War and Peace
         </book>
     </books>
+
+To transform your XML based on pattern matches, use the `scala.xml.transform.RuleTransformer` in combination with one more `scala.xml.transform.RewriteRule` definitions.
+
+For example, consider the following XML value for calendar data:
+
+    val doc = <calendar>
+      <week>
+        <day>Monday</day>
+        <day>Tuesday</day>
+        <day>Wednesday</day>
+        <day>Thursday</day>
+        <day>Friday</day>
+      </week>
+      <year>
+        <month>January</month>
+        <month>February</month>
+        <month>March</month>
+      </year>
+
+Here's a rule for abbreviating just the days of the week:
+
+    val abbreviateDayRule = new RewriteRule {
+      override def transform(n: Node): Seq[Node] = n match {
+        case elem: Elem if elem.label == "day" =>
+          elem.copy(child = elem.child collect {
+            case Text(data) => Text(data.take(3))
+          })
+        case n => n
+      }
+    }
+
+You can then create a transformer, and transform the document:
+
+    val transformer = new RuleTransformer(abbreviateDayRule)
+    transformer(doc)
+
+Producing:
+
+    <calendar>
+      <week>
+        <day>Mon</day>
+        <day>Tue</day>
+        <day>Wed</day>
+        <day>Thu</day>
+        <day>Fri</day>
+      </week>
+      <year>
+        <month>January</month>
+        <month>February</month>
+        <month>March</month>
+      </year>
+    </calendar>
+
+Multiple rules can be combined together.  Here is a rule for removing Fridays, and adding Saturdays.
+
+    val addSaturdayRule = new RewriteRule {
+      override def transform(n: Node): Seq[Node] = n match {
+        case elem: Elem if elem.label == "week" =>
+          elem.copy(child = (elem.child ++ <day>Saturday</day>))
+        case n => n
+      }
+    }
+    val deleteFridayRule = new RewriteRule {
+      override def transform(n: Node): Seq[Node] = n match {
+        case elem: Elem if elem.label == "day" && elem.text == "Friday" => NodeSeq.Empty
+        case n => n
+      }
+    }
+    val transformer = new RuleTransformer(addSaturdayRule, deleteFridayRule)
+    transformer(doc)
+
+Here the day Friday is removed and Saturday is added:
+
+    <calendar>
+      <week>
+        <day>Monday</day>
+        <day>Tuesday</day>
+        <day>Wednesday</day>
+        <day>Thursday</day>
+        <day>Saturday</day>
+      </week>
+      <year>
+        <month>January</month>
+        <month>February</month>
+        <month>March</month>
+      </year>
+    </calendar>
+
+Keep in mind that rewrite rules won't compose if they modify children, or modify values that other rewrite rules depend on.
+
+For example, abbreviating the days, and then trying to delete Friday won't work since "Friday" no longer exists.
+
+    val transformer = new RuleTransformer(abbreviateDayRule, deleteFridayRule)
+    transformer(doc)
+
+Also, making a new tree an element with the copy constructor means the children won't be transformed.  So making new children under the `week` element with Friday removed first, and then adding Saturday (or vice versa), will skip the second rewrite rule:
+
+    val transformer = new RuleTransformer(addSaturdayRule, deleteFridayRule)
+    transformer(doc)
