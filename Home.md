@@ -17,7 +17,7 @@ This page in other languages:
 
 ### For Contributors
 
-* [[Contributer guide]]
+* [[Contributor guide]]
 * [[Coding guidelines]]
 * [[Review tips]]
 * [[Release plans]]
