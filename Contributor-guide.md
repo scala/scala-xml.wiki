@@ -6,7 +6,7 @@ This guide for contributors assumes you have some experience with Scala and the 
 It doesn't hurt to also have experience with JUnit 4 for writing unit tests, Scaladoc for API documentation and Markdown for other documentation:
 
 - http://junit.org
-- https://docs.scala-lang.org/overviews/scaladoc/for-library-authors.html
+- http://docs.scala-lang.org/overviews/scaladoc/for-library-authors.html
 - http://daringfireball.net/projects/markdown/
 
 To start hacking on scala-xml, first check out the source code with git:
@@ -29,7 +29,7 @@ Here are some good example branch names:
 - `fix-readme-typo`
 - `dependency-classpath-issue`
 
-And start the sbt build tool:
+After checking out a branch, you can start the sbt build tool:
 
     sbt
 
@@ -115,13 +115,13 @@ After forking, add your downstream origin where `USERNAME` is your GitHub userna
 
     git remote add origin git@github.com/USERNAME/scala-xml.git
 
-Then push your `BRANCHNAME` from above to `origin`:
+Then push your `BRANCHNAME` from above to your `origin`:
 
     git push -u origin BRANCHNAME
 
 And then create a pull request, see https://github.com/scala/scala-xml/pull/new/master
 
-If `master` gets updated, and you are asked to rebase your your branch against master, then do the following:
+If `master` gets updated, and you are asked to rebase your branch against master, then do the following:
 
     git rebase master
     git push -f origin BRANCHNAME
