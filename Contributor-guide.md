@@ -45,6 +45,26 @@ And produce the API docs:
 
     > doc
 
+To run a single test, run `testOnly`:
+
+    > testOnly scala.xml.XMLTest
+
+To pass arguments to the [junit-interface](https://github.com/sbt/junit-interface), use `testOnly`
+
+    > testOnly -- -v scala.xml.XMLTest.* 
+
+You can access the Scala console REPL, but it doesn't use the scala-xml source code, but instead uses the last version of [a classpath issue with sbt and the Scala compiler](https://github.com/scala/scala-module-dependency-sample/pull/14)
+
+    > console
+    scala> val html = """<p><a href="http://scala-lang.org/">Scala</a></p>"""
+    html: String = <p><a href="http://scala-lang.org/">Scala</a></p>
+    
+    scala> val src = scala.xml.Source.fromString(html)
+    src: org.xml.sax.InputSource = org.xml.sax.InputSource@694cc703
+    
+    scala> val xml = scala.xml.XML.load(src)
+    xml: scala.xml.Elem = <p><a href="http://scala-lang.org/">Scala</a></p>
+
 If you want to locally publish a modified version of scala-xml to your system, first edit the `build.sbt` file and modify the version to be something other than `SNAPSHOT`.  For instance, consider using the current (`HEAD`) git short hash:
 
     version := "1.1.0-1e8c888", // "1.1.0-SNAPSHOT",
