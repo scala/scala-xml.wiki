@@ -33,6 +33,10 @@ After checking out a branch, you can start the sbt build tool:
 
     sbt
 
+If you want to use another version of Java, not the default, you can override it with:
+
+    env JAVA_HOME="$(/usr/libexec/java_home -1.6)" sbt
+
 You can compile the library source code in sbt:
 
     > compile
