@@ -7,6 +7,10 @@ In Scala 2.11 and later, add the following to your `build.sbt` file's `libraryDe
 
     "org.scala-lang.modules" %% "scala-xml" % "1.0.6"
 
+You can then, for example, use XML literals:
+
+    val book: scala.xml.Elem = <book id="b20234">Magic of scala-xml</book>
+
 You can query XML values with an XPath-like syntax:
 
     val id = book \@ "id"
