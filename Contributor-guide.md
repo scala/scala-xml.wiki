@@ -9,6 +9,22 @@ It doesn't hurt to also have experience with JUnit 4 for writing unit tests, Sca
 - http://docs.scala-lang.org/overviews/scaladoc/for-library-authors.html
 - http://daringfireball.net/projects/markdown/
 
+These are some of the tasks of the project you can contribute to:
+
+- Discuss scala-xml with other users on the Gitter chat channel
+  - https://gitter.im/scala/scala-xml
+- Confirm or verify issues that are submitted
+  - https://github.com/scala/scala-xml/issues
+- Review and verify pull requests that are submitted
+  - https://github.com/scala/scala-xml/pulls
+- Contribute documentation to the Wiki
+  - https://github.com/scala/scala-xml/wiki
+- Improve the API documentation (see Scaladoc link above)
+  - http://www.scala-lang.org/api/current/scala-xml/scala/xml/index.html
+- Ask and answer questions on Stack Overflow:
+  - https://stackoverflow.com/questions/tagged/scala-xml
+  - https://stackoverflow.com/questions/tagged/scala+xml
+
 To start hacking on scala-xml, first check out the source code with git:
 
     git clone -o upstream git@github.com:scala/scala-xml.git
