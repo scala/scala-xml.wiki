@@ -21,8 +21,14 @@ Every so often a new major or minor release of Scala is released.  It is worth u
 
 - https://github.com/scala/scala/releases
 
+## Scala community builds
+
+Lightbend operates a build infrastructure that builds a number of Scala community projects, including the compiler and the scala-xml library.  This is a homegrown build system, that is separate from Travis, that is run daily to try and discover integration issues between libraries.
+
+- https://github.com/scala/community-builds/
+
 ## Migration Manager for Scala
 
-Since the scala-xml is a well-established library, it is important to avoid the risk of changing the source and binary compatability.  There is an sbt plugin that can monitor this situation by comparing the current source version with a previous published release of the library.  
+Since the scala-xml is a well-established library, it is important to avoid the risk of changing the source and binary compatability.  There is an sbt plugin that can monitor this situation by comparing the current source version with a previous published release of the library.  It's called the Migration Manager for Scala.
 
 - https://github.com/lightbend/migration-manager
