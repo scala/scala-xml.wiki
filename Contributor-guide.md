@@ -73,7 +73,7 @@ To pass arguments to the [junit-interface](https://github.com/sbt/junit-interfac
 
     > testOnly -- -v scala.xml.XMLTest.* 
 
-You can access the Scala console REPL, but it doesn't use the scala-xml source code, but instead uses the last version of [a classpath issue with sbt and the Scala compiler](https://github.com/scala/scala-module-dependency-sample/pull/14)
+You can access the Scala console REPL, but it doesn't use the scala-xml source code, but instead uses the version used by the Scala compiler because of [a classpath issue with sbt and the Scala compiler](https://github.com/scala/scala-module-dependency-sample/pull/14)
 
     > console
     scala> val html = """<p><a href="http://scala-lang.org/">Scala</a></p>"""
