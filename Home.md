@@ -20,5 +20,6 @@ This page in other languages:
 * [[Contributor guide]]
 * [[Coding guidelines]]
 * [[Maintainer guide]]
+* [[Publishing guide]]
 * [[Review tips]]
 * [[Release plans]]
