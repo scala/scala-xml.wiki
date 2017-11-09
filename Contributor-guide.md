@@ -161,7 +161,10 @@ Then push your `BRANCHNAME` from above to your `origin`:
 
 And then create a pull request, see https://github.com/scala/scala-xml/pull/new/master
 
-If `master` gets updated, and you are asked to rebase your branch against master, then do the following:
+If `master` gets updated and you are asked to rebase your branch against master, then do the following:
 
+    git checkout master
+    git fetch upstream master
+    git checkout BRANCHNAME
     git rebase master
     git push -f origin BRANCHNAME
