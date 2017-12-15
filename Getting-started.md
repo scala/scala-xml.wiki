@@ -1,4 +1,4 @@
-The following documentation assumes you're familiar with and already using both the Scala programminag language and the sbt build tool:
+The following documentation assumes you're familiar with and already using both the Scala programming language and the sbt build tool:
 
 * http://scala-lang.org/
 * http://scala-sbt.org/
