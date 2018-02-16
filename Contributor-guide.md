@@ -1,3 +1,13 @@
+Like Scala, the scala-xml library is distributed under a modified BSD license.  The copyright is held by EPFL and Lightbend.
+
+Contributors should sign the the contributor license agreement (CLA).  This is common practice in community-based free and open source software projects.
+
+https://www.lightbend.com/contribute/cla/scala
+
+The scala-xml project is committed to making the Scala community a welcoming and safe place for newcomers and regular contributors. 
+
+https://scala-lang.org/conduct/
+
 This guide for contributors assumes you have some experience with Scala and the scala-xml library, but also with using sbt and git:
 
 - http://scala-sbt.org
