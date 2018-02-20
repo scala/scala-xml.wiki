@@ -17,3 +17,5 @@ https://github.com/scala/scala-xml/releases/new
 You should try to document what has changed in the release.  You can use the release notes of previously released versions as examples.
 
 The only part that is not automated requires the Scala compiler team at Lightbend, Inc.  They will do one last sanity check and then manually close and release the staging repos on Sonatype to allow the artifacts to proceed to Maven Central.
+
+After you make a release, you'll need to bump at least the minor version number in `build.sbt`.
