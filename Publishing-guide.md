@@ -19,3 +19,7 @@ You should try to document what has changed in the release.  You can use the rel
 The only part that is not automated requires the Scala compiler team at Lightbend, Inc.  They will do one last sanity check and then manually close and release the staging repos on Sonatype to allow the artifacts to proceed to Maven Central.
 
 After you make a release, you'll need to bump at least the minor version number in `build.sbt`.
+
+Someone at Lightbend can probably help you post something to Twitter.  Previous tweets:
+
+https://twitter.com/search?q=%40scala_lang+scala-xml
