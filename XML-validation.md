@@ -6,10 +6,10 @@ When XML parsed by scala-xml is malformed, it will throw errors that aren't enti
 
     val schemaLang = javax.xml.XMLConstants.W3C_XML_SCHEMA_NS_URI
     val xsdFile = new java.io.FileInputStream("sitemap-v0.9.xsd")
-    val xsdStream = new StreamSource(xsdFile)
-    val schema = SchemaFactory.newInstance(schemaLang).newSchema(xsdStream)
+    val xsdStream = new javax.xml.transform.stream.StreamSource(xsdFile)
+    val schema = javax.xml.validation.SchemaFactory.SchemaFactory.newInstance(schemaLang).newSchema(xsdStream)
 
-    val factory = SAXParserFactory.newInstance()
+    val factory = javax.xml.parsers.SAXParserFactory.newInstance()
     factory.setNamespaceAware(true)
     factory.setSchema(schema)
     val validatingParser = factory.newSAXParser()
