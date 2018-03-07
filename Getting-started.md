@@ -5,7 +5,7 @@ The following documentation assumes you're familiar with and already using both 
 
 In Scala 2.11 and later, add the following to your `build.sbt` file's `libraryDependencies`:
 
-    "org.scala-lang.modules" %% "scala-xml" % "1.0.6"
+    "org.scala-lang.modules" %% "scala-xml" % "1.1.0"
 
 You can then, for example, use XML literals:
 
