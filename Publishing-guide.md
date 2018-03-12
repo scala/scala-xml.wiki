@@ -4,7 +4,7 @@ Publishing with Sonatype is accomplished by the scala-module sbt plugin:
 
 https://github.com/scala/sbt-scala-module
 
-Whenever a tag is pushed, Travis does the task of publishing since the credentials are encrypted in `.travis.yml`.
+Whenever a tag is pushed, Travis does the task of publishing.  This is possible because the credentials are encrypted in `.travis.yml`.
 
 https://travis-ci.org/scala/scala-xml
 
@@ -19,6 +19,10 @@ You should try to document what has changed in the release.  You can use the rel
 The only part that is not automated requires the Scala compiler team at Lightbend, Inc.  They will do one last sanity check and then manually close and release the staging repos on Sonatype to allow the artifacts to proceed to Maven Central.
 
 After you make a release, you'll need to bump at least the minor version number in `build.sbt`.
+
+The Scala compiler can then have its dependency for scala-xml updated to the new version.  Someone at Lightbend will initiate this upgrade assuming the compiler team is amenable to it.
+
+The bootstrap process in Scala will also try to self-compile the compiler and need its dependencies (including scala-xml) built for the new major version.  If there are any changes to the build in scala-xml, the compiler's build suite will need to be updated accordingly as well.
 
 Someone at Lightbend can probably help you post something to Twitter.  Previous tweets:
 
