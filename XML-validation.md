@@ -1,4 +1,4 @@
-XML literals in your Scala code will not compile if the XML is malformed.  However, there is no way for the Scala compiler to validate whether the XML conforms to an XML schema definition (XSD).
+XML literals in your Scala code will not compile if the XML is not well-formed.  However, there is no way for the Scala compiler to validate whether the XML conforms to an XML schema definition (XSD).
 
 More often you'll be writing an application that is reading XML from a file.  That file can either be well-formed or malformed.  But even if it is well-formed XML, the XML may be invalid and not have the expected elements that were expected.
 
