@@ -126,6 +126,7 @@ For example, consider the following XML value for calendar data:
         <month>February</month>
         <month>March</month>
       </year>
+    </calendar>
 
 Here's a rule for abbreviating just the days of the week:
 
@@ -141,8 +142,8 @@ Here's a rule for abbreviating just the days of the week:
 
 You can then create a transformer, and transform the document:
 
-    val transformer = new RuleTransformer(abbreviateDayRule)
-    transformer(doc)
+    val transform = new RuleTransformer(abbreviateDayRule)
+    transform(doc)
 
 Producing:
 
@@ -176,8 +177,8 @@ Multiple rules can be combined together.  Here is a rule for removing Fridays, a
         case n => n
       }
     }
-    val transformer = new RuleTransformer(addSaturdayRule, deleteFridayRule)
-    transformer(doc)
+    val transform = new RuleTransformer(addSaturdayRule, deleteFridayRule)
+    transform(doc)
 
 Here the day Friday is removed and Saturday is added:
 
@@ -200,10 +201,22 @@ Keep in mind that rewrite rules won't compose if they modify children, or modify
 
 For example, abbreviating the days, and then trying to delete Friday won't work since "Friday" no longer exists.
 
-    val transformer = new RuleTransformer(abbreviateDayRule, deleteFridayRule)
-    transformer(doc)
+    val transform = new RuleTransformer(abbreviateDayRule, deleteFridayRule)
+    transform(doc)
 
-Also, making a new tree an element with the copy constructor means the children won't be transformed.  So making new children under the `week` element with Friday removed first, and then adding Saturday (or vice versa), will skip the second rewrite rule:
+Produces a calendar with fridays, still:
 
-    val transformer = new RuleTransformer(addSaturdayRule, deleteFridayRule)
-    transformer(doc)
+    <calendar>
+      <week>
+        <day>Mon</day>
+        <day>Tue</day>
+        <day>Wed</day>
+        <day>Thu</day>
+        <day>Fri</day>
+      </week>
+      <year>
+        <month>January</month>
+        <month>February</month>
+        <month>March</month>
+      </year>
+    </calendar>
