@@ -12,7 +12,7 @@ import javax.xml.transform.stream.StreamSource
 import javax.xml.validation.SchemaFactory
 import javax.xml.parsers.SAXParserFactory
 import scala.xml.factory.XMLLoader
-import scala.xml.parsing
+import scala.xml.{Elem, parsing}
 
 val xsdPath = Paths.get("sitemap-v0.9.xsd")
 val xsdContents = Files.readAllBytes(xsdPath)
