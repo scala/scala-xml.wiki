@@ -37,7 +37,7 @@ Retrieving the child elements is possible, but a little more complicated:
     val titles = (books \ "book").map(_.text).toList
     titles: List[String] = List(Don Quixote, War and Peace)
 
-Many return types of scala-xml are are Scala collections.  If you aren't familiar with Scala collections, you should read the [documentation for Scala collections](http://www.scala-lang.org/api/current/scala/collection/index.html).
+Many return types of scala-xml are Scala collections.  If you aren't familiar with Scala collections, you should read the [documentation for Scala collections](http://www.scala-lang.org/api/current/scala/collection/index.html).
 
 Finding the text of an XML element by its id
 
