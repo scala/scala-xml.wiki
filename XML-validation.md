@@ -7,7 +7,7 @@ When XML parsed by scala-xml is malformed, it will throw errors that aren't enti
 ```scala
 import java.io.ByteArrayInputStream
 import java.nio.file.{Files, Paths}
-import java.xml.XMLConstants._
+import javax.xml.XMLConstants._
 import javax.xml.transform.stream.StreamSource
 import javax.xml.validation.SchemaFactory
 import javax.xml.parsers.SAXParserFactory
