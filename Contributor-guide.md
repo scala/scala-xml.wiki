@@ -106,17 +106,17 @@ Which you can get from the git command:
 
 Since the scala-xml library has to compile to two target platforms, Java and Javascript, there are two sbt projects:
 
-- `root`
-  - `xmlJVM`
+- `scala-xml`
+  - `xml`
   - `xmlJS`
 
 They can be listed with the `projects` command in sbt:
 
     > projects
     [info] In file:~/scala-xml/
-    [info] 	 * root
+    [info] 	 * scala-xml
+    [info] 	   xml
     [info] 	   xmlJS
-    [info] 	   xmlJVM
 
 To change the current project, use the `project` in sbt:
 
@@ -132,7 +132,7 @@ Alternatively, you can run sbt commands for a project by adding the project name
 
     > xmlJS/compile
 
-If you are in the `root` project, you will be running a command for both projects:
+If you are in the root `scala-xml` project, you will be running a command for both projects:
 
     > compile
     [info] Compiling Scala sources to ~/scala-xml/jvm/target/scala-2.13/classes...
