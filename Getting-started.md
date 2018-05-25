@@ -7,11 +7,11 @@ In Scala 2.11 and later, add the following to your `build.sbt` file's `libraryDe
 
     "org.scala-lang.modules" %% "scala-xml" % "1.1.0"
 
-You also need to use sbt version 1.1.2, or later.
-
-For earlier versions of sbt, you need to add the following:
+You also need to use sbt version 1.1.2, or later.  For earlier version of sbt, you need to add the following to your sbt `build.sbt` file:
 
     fork := true
+
+**Note:** In Scala 2.12 and earlier, regardless of whether you included scala-xml as a dependency or not, you could use scala-xml from the console in sbt.  Furthermore, there was no way to use a different version of scala-xml from the console in sbt than the one used by the compiler.  This wasn't fixed until Scala 2.13 and later.
 
 Once you've added the dependency, you can use XML literals, for example:
 
