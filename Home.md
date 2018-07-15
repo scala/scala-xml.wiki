@@ -15,6 +15,7 @@ This page in other languages:
 * [[XML Processing]]
 * [[XML validation]]
 * [[Scala XML and Apache Spark]]
+* [[FAQ]]
 
 ### For Contributors
 
