@@ -13,39 +13,44 @@ This guide for contributors assumes you have some experience with Scala and the 
 - http://scala-sbt.org
 - http://git-scm.com
 
-It doesn't hurt to also have experience with JUnit 4 for writing unit tests, Scaladoc for API documentation and Markdown for other documentation:
+It doesn't hurt to also have experience with the following:
 
-- http://junit.org
-- http://docs.scala-lang.org/overviews/scaladoc/for-library-authors.html
-- http://daringfireball.net/projects/markdown/
+- JUnit 4 for writing unit tests,
+  - http://junit.org
+- Scaladoc for API documentation and
+  - http://docs.scala-lang.org/overviews/scaladoc/for-library-authors.html
+- Markdown for other documentation:
+  - http://daringfireball.net/projects/markdown/
 
 These are some of the tasks of the project you can contribute to:
 
-- Discuss scala-xml with other users on the Gitter chat channel
-  - https://gitter.im/scala/scala-xml
-- Confirm or verify issues that are submitted
-  - https://github.com/scala/scala-xml/issues
-- Review and verify pull requests that are submitted
-  - https://github.com/scala/scala-xml/pulls
-- Contribute documentation to the Wiki
-  - https://github.com/scala/scala-xml/wiki
-- Improve the API documentation (see Scaladoc link above)
-  - http://www.scala-lang.org/api/current/scala-xml/scala/xml/index.html
-- Ask and answer questions on Stack Overflow:
-  - https://stackoverflow.com/questions/tagged/scala-xml
-  - https://stackoverflow.com/questions/tagged/scala+xml
+1. Discuss scala-xml with other users on the Gitter chat channel
+   - https://gitter.im/scala/scala-xml
+2. Confirm or verify issues that are submitted
+   - https://github.com/scala/scala-xml/issues
+3. Review and verify pull requests that are submitted
+   - https://github.com/scala/scala-xml/pulls
+4. Contribute documentation to the Wiki
+   - https://github.com/scala/scala-xml/wiki
+5. Improve the API documentation (see Scaladoc link above)
+   - http://www.scala-lang.org/api/current/scala-xml/scala/xml/index.html
+6. Ask and answer questions on Stack Overflow:
+   - https://stackoverflow.com/questions/tagged/scala-xml
+   - https://stackoverflow.com/questions/tagged/scala+xml
+7. Good first issues for new contributors are tagged as "good first issue":
+   - https://github.com/scala/scala-xml/issues?q=label:%22good+first+issue%22
 
 To start hacking on scala-xml, first check out the source code with git:
 
-    git clone -o upstream git@github.com:scala/scala-xml.git
+    $ git clone -o upstream git@github.com:scala/scala-xml.git
 
 Then change to the `scala-xml` sub-directory:
 
-    cd scala-xml
+    $ cd scala-xml
 
 You don't want to commit to master, so create a new branch named `BRANCHNAME`
 
-    git checkout -b BRANCHNAME master
+    $ git checkout -b BRANCHNAME master
 
 Here are some good example branch names:
 
@@ -57,11 +62,11 @@ Here are some good example branch names:
 
 After checking out a branch, you can start the sbt build tool:
 
-    sbt
+    $ sbt
 
 If you want to use another version of Java, not the default, you can override it with:
 
-    env JAVA_HOME="$(/usr/libexec/java_home -1.6)" sbt
+    $ env JAVA_HOME="$(/usr/libexec/java_home -1.6)" sbt
 
 You can compile the library source code in sbt:
 
@@ -163,18 +168,18 @@ If you decide you want to contribute a patch back, feel free to hit the fork but
 
 After forking, add your downstream origin where `USERNAME` is your GitHub username:
 
-    git remote add origin git@github.com/USERNAME/scala-xml.git
+    $ git remote add origin git@github.com/USERNAME/scala-xml.git
 
 Then push your `BRANCHNAME` from above to your `origin`:
 
-    git push -u origin BRANCHNAME
+    $ git push -u origin BRANCHNAME
 
 And then create a pull request, see https://github.com/scala/scala-xml/pull/new/master
 
 If `master` gets updated and you are asked to rebase your branch against master, then do the following:
 
-    git checkout master
-    git fetch upstream master
-    git checkout BRANCHNAME
-    git rebase master
-    git push -f origin BRANCHNAME
+    $ git checkout master
+    $ git fetch upstream master
+    $ git checkout BRANCHNAME
+    $ git rebase master
+    $ git push -f origin BRANCHNAME
