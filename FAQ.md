@@ -45,23 +45,76 @@ version.
 
 ## What will be changing for XML in Scala 3 (code named "Dotty")?
 
-As of July 2018, Scala 3 will provide XML string interpolation via a
-scala-xml-quote module.
+As of July 2018, Scala 3 will plan to provide XML string interpolation
+via a scala-xml-quote module.
 
 ## Will Scala 3 (code named "Dotty") support XML literals?
 
-No, to simplify the Scala parser and compiler and the language
-definition, the XML literal support will be dropped in Scala 3.  As of
-June 2018, XML literals are still not removed from the Dotty code
-base.
+No, to simplify the Scala parser and compiler and the Scala language
+specification, the XML literal support will be dropped in Scala 3.  As
+of July 2018, XML literals are still not removed from the Dotty code
+base, though.
 
 ## What will happen with scala-xml in Scala 3 ("Dotty")?
 
-There will no longer be possible for scala-xml to provide XML literal
-"support" in Scala 3.x.  The proposed XML string interpolation will be
-an optional module in Scala 3.x to provide type checked XML strings as
-an alternative to XML literals in Scala 2.x.  As of July 2018, the XML
-string interpolation module still has a dependency on the scala-xml
-library.  As of July 2018, the scala-xml library is still a direct
-dependency in the Dotty compiler code base, as well, but it will be
-ripped out any day now.
+There won't be a way for scala-xml to provide XML literal "support" in
+Scala 3.x.  The proposed XML string interpolation will be an optional
+module in Scala 3.x to provide type checked XML strings as an
+alternative to XML literals in Scala 2.
+
+As of July 2018, the XML string interpolation module still has a
+dependency on the scala-xml library.  As of July 2018, the scala-xml
+library is still a direct dependency in the Dotty compiler code base,
+as well, but the plan is to rip it out soon.
+
+## What parts of the Scala ecosystem depend on XML literals?
+
+As of July 2018, the following Scala-based projects depend on XML
+literals.
+
+1. [Scala compiler] test suite
+1. Scala 3 compiler ("[dotty]") test suite
+1. [Scala compiler] scaladoc (dropped in 2.13.0-M4)
+1. [Scala compiler] build.sbt
+1. The [Scala XML] test suite
+1. `pomExtra` in sbt configuration
+1. XML responses in [Play Framework]
+1. XML responses in [Lift Framework]
+1. [Spark XML] test suite
+1. Akka HTTP test suite
+1. Scalatest test suite
+1. scalaxb test suite
+1. scoverage plugin
+1. Intellij sbt plugin test suite
+1. Binding.scala by ThoughtWorks, Inc.
+1. scalajs-react support for JSX
+1. Twirl (uses string interpolation?)
+1. monadic-html (only for Scala.js)
+1. validation-xml test suite
+1. XML responses in http4s
+1. Apache daffodil test suite
+1. scala-xml-diff test suite
+1. xs4s test suite
+1. yaidom test suite
+1. xmlrpc for Scala test suite
+1. xtract test suite
+1. xml-lens (doesn't use literals?)
+
+## What are popular use cases for XML literal support?
+
+It is common to write Scala code that can interact with XML files or
+XML data without literals.  Here are some examples of using XML
+literals in Scala code.
+
+1. XML protocols (eg. SOAP, HTTP requests and responses, ...)
+1. HTML templating
+1. XML templating
+1. JSX syntax in React.js
+1. Setting Maven-style pom.xml settings
+
+    [Scala compiler]: https://github.com/scala/scala
+    [dotty]: https://github.com/lampepfl/dotty
+    [Play Framework]: https://github.com/playframework/playframework
+    [Lift Framework]: https://github.com/lift/framework
+    [Scala XML]: https://github.com/scala/scala-xml/
+    [Spark XML]: https://github.com/databricks/spark-xml/
