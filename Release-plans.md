@@ -40,14 +40,6 @@ As of 27-Sep-2018, there are
   - None
 - Merge?
   - Merge [#110](/scala/scala-xml/pull/110) Add Scalacheck
-  - Merge [#113](/scala/scala-xml/pull/113) Fix whitespace trim in Utility
-  - Merge [#140](/scala/scala-xml/pull/140) Fix space insertion between entities
-  
-  - Closed [#8](/scala/scala-xml/pull/8) CI integration
-  - Closed [#44](/scala/scala-xml/pull/44) Fixed by [#93](/scala/scala-xml/pull/93)
-  - Closed [#49](/scala/scala-xml/pull/44) Fixed by [#109](/scala/scala-xml/pull/109) need to publish Scala.js
-  - Closed [#149](/scala/scala-xml/pull/149) Fix maven badges
-  - Closed [#85](/scala/scala-xml/pull/85) Use [#89](/scala/scala-xml/pull/89) instead for fixing [#72](/scala/scala-xml/issue/72)
 
 ## Past releases
 
