@@ -40,7 +40,12 @@ Retrieving the child elements is possible, but a little more complicated:
 
 Many return types of scala-xml are Scala collections.  If you aren't familiar with Scala collections, you should read the [documentation for Scala collections](http://www.scala-lang.org/api/current/scala/collection/index.html).
 
-Finding the text of an XML element by its id
+Extracting the attribute values can be done with:
+
+    val ids = (books \ "book").map(book => book \@ "id").toList
+    ids: List[String] = List(b1615, b1867)
+
+Finding the text of an XML element by its id:
 
     val quixote = (books \ "book").find(book => (book \@ "id") == "b1615").map(_.text)
     quixote: Option[String] = Some(Don Quixote)
