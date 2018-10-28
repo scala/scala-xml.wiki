@@ -27,14 +27,15 @@ You can query XML values with an XPath-like syntax:
 
 XML more often has sub-elements:
 
-    val books = <books>
-      <book id="b1615">Don Quixote</book>
-      <book id="b1867">War and Peace</book>
-    </books>
+    val books = 
+      <books>
+        <book id="b1615">Don Quixote</book>
+        <book id="b1867">War and Peace</book>
+      </books>
 
 Retrieving the child elements is possible, but a little more complicated:
 
-    val titles = (books \ "book").map(_.text).toList
+    val titles = (books \ "book").map(book => book.text).toList
     titles: List[String] = List(Don Quixote, War and Peace)
 
 Many return types of scala-xml are Scala collections.  If you aren't familiar with Scala collections, you should read the [documentation for Scala collections](http://www.scala-lang.org/api/current/scala/collection/index.html).
@@ -100,6 +101,9 @@ To format XML use the `scala.xml.PrettyPrinter` to configure the line length and
 
     val pp = new scala.xml.PrettyPrinter(24, 4)
     pp.format(books)
+
+The code above will output the following XML:
+
     <books>
         <book id="b1615">
             Don Quixote
@@ -113,20 +117,21 @@ To transform your XML based on pattern matches, use the `scala.xml.transform.Rul
 
 For example, consider the following XML value for calendar data:
 
-    val doc = <calendar>
-      <week>
-        <day>Monday</day>
-        <day>Tuesday</day>
-        <day>Wednesday</day>
-        <day>Thursday</day>
-        <day>Friday</day>
-      </week>
-      <year>
-        <month>January</month>
-        <month>February</month>
-        <month>March</month>
-      </year>
-    </calendar>
+    val doc = 
+      <calendar>
+        <week>
+          <day>Monday</day>
+          <day>Tuesday</day>
+          <day>Wednesday</day>
+          <day>Thursday</day>
+          <day>Friday</day>
+        </week>
+        <year>
+          <month>January</month>
+          <month>February</month>
+          <month>March</month>
+        </year>
+      </calendar>
 
 Here's a rule for abbreviating just the days of the week:
 
