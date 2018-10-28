@@ -11,6 +11,8 @@ You also need to use sbt version 1.1.2, or later.  For earlier version of sbt, y
 
     fork := true
 
+This runs your code in a forked process in sbt 1.1.1 and earlier, so that it doesn't conflict with the scala-xml that the Scala compiler depends.  Earlier versions of sbt would ignore the scala-xml version without forking and just compile, run, and run tests against the version of scala-xml that the Scala compiler depends on (for Scaladoc).
+
 **Note:** In Scala 2.12 and earlier, regardless of whether you included scala-xml as a dependency or not, you could use scala-xml from the console in sbt.  Furthermore, there was no way to use a different version of scala-xml from the console in sbt than the one used by the compiler.  This wasn't fixed until Scala 2.13 and later.
 
 Once you've added the dependency, you can use XML literals, for example:
