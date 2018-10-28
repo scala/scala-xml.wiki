@@ -102,7 +102,7 @@ You can access the Scala console REPL, but it doesn't use the scala-xml source c
 
 If you want to locally publish a modified version of scala-xml to your system, first edit the `build.sbt` file and modify the version to be something other than `SNAPSHOT`.  For instance, consider using the current (`HEAD`) git short hash:
 
-    version := "1.1.0-1e8c888", // "1.1.0-SNAPSHOT",
+    version := "1.2.0-1e8c888", // "1.2.0-SNAPSHOT",
 
 Which you can get from the git command:
 
