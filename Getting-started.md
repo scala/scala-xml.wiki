@@ -47,6 +47,20 @@ Extracting the attribute values can be done with:
     val ids = (books \ "book").map(book => book \@ "id").toList
     ids: List[String] = List(b1615, b1867)
 
+Many users assume they can write it as:
+
+    val ids = books \ "book" \@ "id"
+    ids: String = ""
+
+The above compiles, but fails to return the attributes.
+
+This is because the first path for `book` returns a collection of `book` elements:
+ 
+    val bookSeq = books \ "book"
+    bookSeq: NodeSeq = NodeSeq(<book id="b1615">...</book>, <book id="b1867">...</book)
+
+And a sequence of `book` nodes do not have a _single_ attribute.
+
 Finding the text of an XML element by its id:
 
     val quixote = (books \ "book").find(book => (book \@ "id") == "b1615").map(_.text)
