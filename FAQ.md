@@ -45,7 +45,7 @@ Scala 2.12 depends on 1.0.6, but you can use a later (or earlier)
 version.
 
 | Scala compiler |   scala-xml   |
-|----------------+---------------|
+|----------------|---------------|
 |   2.10         |   _included_  |
 |   2.11         |   1.0.5       |
 |   2.12         |   1.0.6       |
