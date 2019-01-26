@@ -36,12 +36,20 @@ sbt 1.1.2 and later for all version of Scala (2.11 and later).
 Yes, a library or any Scala program can use a different version of
 Scala XML from the version that the Scala compiler depends on.
 
-As of July 2018, any version of scala-xml up to 1.1.0 is still
-source-compatible to Scala 2.11.  The compiler doesn't bother changing
+As of September 2018, all versions of scala-xml up to 1.1.1 is still
+source-compatible to the scala-xml that shipped with Scala 2.11.  The
+compiler doesn't bother changing
 its version of scala-xml after the first release in the major version
 series.  Scala 2.11 depends on 1.0.5, but you can use a later version.
 Scala 2.12 depends on 1.0.6, but you can use a later (or earlier)
 version.
+
+| Scala compiler |   scala-xml   |
+|----------------+---------------|
+|   2.10         |   _included_  |
+|   2.11         |   1.0.5       |
+|   2.12         |   1.0.6       |
+|   2.13         |   _removed_   |
 
 ## What will be changing for XML in Scala 3 (code named "Dotty")?
 
