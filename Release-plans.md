@@ -6,28 +6,25 @@ Methods exist in GitHub for the project admin to plan releases by tagging pull r
 
 ### Status
 
-The current proposal documents what has already been merged since the last release on 26-Sep-2018, [1.1.1](/scala/scala-xml/releases/tag/v1.1.1), and then suggests what to do with the open pull requests and issues.
+The current proposal documents what has already been merged since the last release on 5-Apr-2019, [1.2.0](/scala/scala-xml/releases/tag/v1.2.0), and then suggests what to do with the open pull requests and issues.
 
-As of 27-Sep-2018, there are
+As of 5-Apr-2019, there are
 
-- 11 open pull requests, 
-- 28 open issues, and
+- 10 open pull requests, 
+- 27 open issues, and
 - master currently contains
   - 0 enhancements
   - 0 bug-fix pull requests,
   - 0 refactoring pull requests, and then
-  - 0 administrative (build, doc, ...) pull requests.
+  - 3 administrative (build, doc, ...) pull requests.
 
 ### Discussion:
 
 - [@ashawley](/ashawley): Previous releases tried to reduce the risk and the scope of any possible regression by spreading changes across multiple releases, rather than including as much as possible in any single release.  For the next release, we can entertain breaking compatability because a classpath defect with sbt and the compiler was fixed in sbt 1.1.2.  I propose fixing defects and making improvements, and compatibility changes will trigger a minor version increment.  More significant improvements will be delayed for a major version increment [2.0.0](/scala/scala-xml/issues?q=milestone:2.0.0).
 
-## [1.2.0](/scala/scala-xml/issues?q=milestone:1.2.0)
+## [2.0.0](/scala/scala-xml/issues?q=milestone:2.0.0)
 - Administrative:
   - Bump version in build.sbt
- - After the release, bump version for the next release.
-  - Update crossScalaVersions to latest Scala
-  - Change mimaPreviousVersion in build.sbt to more recent scala-xml
 - Closed
   - None
 - Fix?
@@ -35,7 +32,6 @@ As of 27-Sep-2018, there are
   - Unnecessary escape,  [#57](/scala/scala-xml/issue/57)
   - Reverse attribute order,  [#65](/scala/scala-xml/issue/65)
   - Apostrophe escaping,  [#167](/scala/scala-xml/issue/167)
-  - Empty attribute matching error inconsistent, [#249](/scala/scala-xml/issue/249)
 - Merged
   - None
 - Merge?
@@ -61,6 +57,8 @@ As of 27-Sep-2018, there are
   - [1.1.0 milestone](/scala/scala-xml/issues?q=milestone%3A1.1.0)
 - [1.1.1 release notes](/scala/scala-xml/releases/tag/v1.1.1)
   - [1.1.1 milestone](/scala/scala-xml/issues?q=milestone%3A1.1.1)
+- [1.2.0 release notes](/scala/scala-xml/releases/tag/v1.2.0)
+  - [1.2.0 milestone](/scala/scala-xml/issues?q=milestone%3A1.2.0)
 
 www.github.com/scala/scala-xml/milestones
 
