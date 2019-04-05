@@ -27,9 +27,7 @@ The API docs for the release can be published with the shell script `admin/api-d
 
 After you make a release, you'll need to bump the minor version number (at the least) in `build.sbt`, and the `mimaPreviousVersion`. 
 
-The Scala compiler can then have its dependency for scala-xml updated to the new version.  Someone at Lightbend will initiate this upgrade assuming the compiler team is amenable to it.
-
-The bootstrap process in Scala will try to self-compile the compiler and its dependencies (including scala-xml) for new major version development.  If there are any changes to the build in scala-xml, the compiler's build suite will need to be updated accordingly as well.
+The Maven badge will automatically update after a release, but if there is a new version of Scala you may need to update or add a Maven badge.
 
 Someone at Lightbend can probably help you post something to Twitter.  Previous tweets:
 
