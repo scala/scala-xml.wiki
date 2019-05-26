@@ -36,7 +36,7 @@ sbt 1.1.2 and later for all version of Scala (2.11 and later).
 Yes, a library or any Scala program can use a different version of
 Scala XML from the version that the Scala compiler depends on.
 
-As of September 2018, all versions of scala-xml up to 1.1.1 is still
+As of May 2019, all versions of scala-xml up to 1.2.0 are still
 source-compatible to the scala-xml that shipped with Scala 2.11.  The
 compiler doesn't bother changing
 its version of scala-xml after the first release in the major version
@@ -53,31 +53,32 @@ version.
 
 ## What will be changing for XML in Scala 3 (code named "Dotty")?
 
-As of July 2018, Scala 3 will plan to provide XML string interpolation
+As of May 2019, Scala 3 will provide support for XML literals, but
+they will be deprecated.  Dotty plans to provide XML string interpolation
 via a scala-xml-quote module.
 
 ## Will Scala 3 (code named "Dotty") support XML literals?
 
 No, to simplify the Scala parser and compiler and the Scala language
-specification, the XML literal support will be dropped in Scala 3.  As
-of July 2018, XML literals are still not removed from the Dotty code
+specification, the XML literal support will eventually be dropped in Scala 3.  As
+of May 2019, XML literals are still not removed from the Dotty code
 base, though.
 
 ## What will happen with scala-xml in Scala 3 ("Dotty")?
 
-There won't be a way for scala-xml to provide XML literal "support" in
+There will be a way for scala-xml to provide XML literals in
 Scala 3.x.  The proposed XML string interpolation will be an optional
 module in Scala 3.x to provide type checked XML strings as an
-alternative to XML literals in Scala 2.
+alternative to XML literals.
 
-As of July 2018, the XML string interpolation module still has a
-dependency on the scala-xml library.  As of July 2018, the scala-xml
+As of May 2019, the XML string interpolation module still has a
+dependency on the scala-xml library.  As of May 2019, the scala-xml
 library is still a direct dependency in the Dotty compiler code base,
 as well, but the plan is to rip it out soon.
 
 ## What parts of the Scala ecosystem depend on XML literals?
 
-As of July 2018, the following Scala-based projects depend on XML
+As of May 2019, the following Scala-based projects depend on XML
 literals.
 
 1. [Scala compiler] test suite
