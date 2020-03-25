@@ -1,7 +1,7 @@
 The following documentation assumes you're familiar with and already using both the Scala programming language and the sbt build tool:
 
-* http://scala-lang.org/
-* http://scala-sbt.org/
+* https://scala-lang.org/
+* https://scala-sbt.org/
 
 In Scala 2.11 and later, add the following to your `build.sbt` file's `libraryDependencies`:
 
