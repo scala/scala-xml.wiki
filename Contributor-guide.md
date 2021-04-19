@@ -48,9 +48,9 @@ Then change to the `scala-xml` sub-directory:
 
     $ cd scala-xml
 
-You don't want to commit to master, so create a new branch named `BRANCHNAME`
+You don't want to commit to main, so create a new branch named `BRANCHNAME`
 
-    $ git checkout -b BRANCHNAME master
+    $ git checkout -b BRANCHNAME main
 
 Here are some good example branch names:
 
@@ -174,12 +174,12 @@ Then push your `BRANCHNAME` from above to your `origin`:
 
     $ git push -u origin BRANCHNAME
 
-And then create a pull request, see https://github.com/scala/scala-xml/pull/new/master
+And then create a pull request, see https://github.com/scala/scala-xml/pull/new/main
 
-If `master` gets updated and you are asked to rebase your branch against master, then do the following:
+If `main` gets updated and you are asked to rebase your branch against main, then do the following:
 
-    $ git checkout master
-    $ git fetch upstream master
+    $ git checkout main
+    $ git fetch upstream main
     $ git checkout BRANCHNAME
-    $ git rebase master
+    $ git rebase main
     $ git push -f origin BRANCHNAME

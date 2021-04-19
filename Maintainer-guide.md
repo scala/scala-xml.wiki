@@ -4,7 +4,7 @@ In addition to primarily monitoring reported issues, and pull requests, you shou
 
 ## Travis
 
-Travis is the continuous integration service.  It builds and runs the tests on their infrastructure as described in the `.travis.yml` located in the project's root directory.  The system is run for all new commits to master, on every change to a pull request, or on your personal fork of the repo if you've enabled it.
+Travis is the continuous integration service.  It builds and runs the tests on their infrastructure as described in the `.travis.yml` located in the project's root directory.  The system is run for all new commits to main, on every change to a pull request, or on your personal fork of the repo if you've enabled it.
 
 - https://travis-ci.org/scala/scala-xml
 - https://docs.travis-ci.com/user/languages/scala/
