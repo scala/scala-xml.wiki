@@ -16,7 +16,7 @@ This guide for contributors assumes you have some experience with Scala and the 
 It doesn't hurt to also have experience with the following:
 
 - JUnit 4 for writing unit tests,
-  - http://junit.org
+  - https://junit.org/junit4/
 - Scaladoc for API documentation and
   - http://docs.scala-lang.org/overviews/scaladoc/for-library-authors.html
 - Markdown for other documentation:
