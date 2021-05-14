@@ -14,7 +14,7 @@ This page in other languages:
 * [[Getting started]]
 * [[XML Processing]]
 * [[XML validation]]
-* [[Safe parser defaults]]
+* [[Safer parser defaults]]
 * [[Scala XML and Apache Spark]]
 * [[FAQ]]
 
