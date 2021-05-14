@@ -5,7 +5,11 @@ The following documentation assumes you're familiar with and already using both 
 
 In Scala 2.11 and later, add the following to your `build.sbt` file's `libraryDependencies`:
 
-    "org.scala-lang.modules" %% "scala-xml" % "1.2.0"
+    "org.scala-lang.modules" %% "scala-xml" % "1.3.0"
+
+For Scala 2.12 and later, you can use Scala XML 2.0 version:
+
+    "org.scala-lang.modules" %% "scala-xml" % "2.0.0"
 
 You also need to use sbt version 1.1.2, or later.  For earlier version of sbt, you need to add the following to your sbt `build.sbt` file:
 
