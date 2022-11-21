@@ -52,4 +52,4 @@ object XMLTest2 extends App {
 
 ### Data Binding ###
 It many cases, you have a DTD for the XML documents you want to process. You will want to create special Scala classes for it, and some code to parse the XML, and to save. Scala comes with a nifty tool that turns your DTDs into a collection of Scala class definitions which do all of this for you.
-Note that documentation and examples on the schema2src tool can be found in Burak's [draft scala xml book](http://burak.emir.googlepages.com/scalaxbook.docbk.html).
+Note that documentation and examples on the schema2src tool can be found in Burak's [draft scala xml book](https://burakemir.ch/scalaxbook.docbk.html).
