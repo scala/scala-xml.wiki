@@ -108,6 +108,7 @@ literals.
 1. xmlrpc for Scala test suite
 1. xtract test suite
 1. xml-lens (doesn't use literals?)
+1. Apache Daffodil
 
 ## What are popular use cases for XML literal support?
 
